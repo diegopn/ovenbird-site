@@ -37,8 +37,10 @@
       "url": {{ site_root_url | jsonify }},
       "image": {{ page_image | jsonify }},
       "softwareVersion": {{ site.app_version | jsonify }},
+      "applicationCategory": {{ site.app_category | jsonify }},
       "operatingSystem": {{ site.app_operating_system | jsonify }},
-      "downloadUrl": {{ site.app_download_url | jsonify }}
+      "downloadUrl": {{ site.app_download_url | jsonify }},
+      "offers": { "@type": "Offer", "price": {{ site.app_price | jsonify }} }
     }{% if page.page_kind == "manual" %},
     {
       "@type": "Person",

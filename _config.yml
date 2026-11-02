@@ -9,6 +9,8 @@ app_version: "0.4.0"
 google_analytics: "G-3RP4FSYR3K"
 app_download_url: "https://github.com/diegopn/ovenbird/releases/download/v0.4.0/Ovenbird-0.4.0-x86_64.flatpak"
 app_operating_system: Linux
+app_category: DeveloperApplication
+app_price: 0
 manual_author:
   name: "Diego Pereira do Nascimento"
   url: "https://diegopn.github.io/"
