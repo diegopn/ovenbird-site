@@ -913,9 +913,6 @@ main :focus-visible {
   border-bottom: 1px solid var(--body-line);
   background: var(--body-soft);
 }
-.manual-hero .wrap {
-  max-width: 1000px;
-}
 .manual-hero h1 {
   max-width: 780px;
   margin: 14px 0;
@@ -950,7 +947,6 @@ main :focus-visible {
   grid-template-columns: minmax(180px, 230px) minmax(0, 1fr);
   align-items: start;
   gap: clamp(30px, 6vw, 84px);
-  max-width: 1100px;
   padding-block: 66px 100px;
 }
 .manual-layout > * {
