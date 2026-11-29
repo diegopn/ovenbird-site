@@ -61,8 +61,16 @@ footer_top: "Voltar ao início ↑"
           <div class="download-copy">
             <p>A versão 0.6.0 está disponível gratuitamente como Flatpak para Linux x86_64 e ARM64.</p>
             <p>Se o Flatpak ainda não estiver configurado no seu computador, <a class="download-setup-link" href="https://flatpak.org/setup" target="_blank" rel="noopener noreferrer">siga as instruções para preparar o seu sistema</a> antes de instalar o app.</p>
-            <a class="button download-button" href="{{ site.app_download_url }}">Baixar Ovenbird 0.6.0 para x86_64</a>
-            <p><a class="download-setup-link" href="{{ site.app_download_url_aarch64 }}">Baixar para Linux ARM64 (aarch64)</a></p>
+            <div class="download-actions" role="group" aria-label="Downloads por arquitetura">
+              <a class="button download-button" href="{{ site.app_download_url }}" aria-label="Baixar Ovenbird 0.6.0 para Linux x86_64, PCs Intel ou AMD">
+                <svg class="download-button-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v3h14v-3"/></svg>
+                <span class="download-button-copy"><span class="download-button-label">Linux x86_64</span><span class="download-button-detail">PCs Intel / AMD</span></span>
+              </a>
+              <a class="button download-button download-button--outline" href="{{ site.app_download_url_aarch64 }}" aria-label="Baixar Ovenbird 0.6.0 para Linux ARM64, arquitetura aarch64">
+                <svg class="download-button-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v3h14v-3"/></svg>
+                <span class="download-button-copy"><span class="download-button-label">Linux ARM64</span><span class="download-button-detail">ARM · aarch64</span></span>
+              </a>
+            </div>
           </div>
         </div>
         <div class="facts download-facts">
