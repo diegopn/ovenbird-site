@@ -1,6 +1,14 @@
 # Ovenbird site
 
-Site de apresentação do [Ovenbird](https://github.com/diegopn/ovenbird), editor LaTeX nativo para GNOME.
+Site do [Ovenbird](https://github.com/diegopn/ovenbird), editor LaTeX nativo para GNOME, com downloads e orientações para escrever, compilar e visualizar projetos.
+
+## O que o site oferece
+
+- Links para os pacotes Flatpak de Linux em x86_64 e ARM64.
+- Apresentação da edição em código e visual, compilação e prévia em PDF.
+- Orientações para organizar projetos e usar a biblioteca BibTeX local.
+- Manuais do usuário em português, inglês e espanhol.
+- Acesso às versões, ao aplicativo e aos guias de uso.
 
 [Manual do usuário (versão 0.6.0)](https://diegopn.github.io/ovenbird-site/manual/): instalação, projetos, edição LaTeX e biblioteca BibTeX.
 
