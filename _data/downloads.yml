@@ -1,0 +1,52 @@
+- platform: Linux
+  packages:
+  - format: DEB
+    files:
+    - - x86_64
+      - ovenbird_0.7.0_amd64-751818c.deb
+    - - ARM64
+      - ovenbird_0.7.0_arm64-751818c.deb
+  - format: RPM
+    files:
+    - - x86_64
+      - ovenbird-0.7.0-1.fc44.x86_64-751818c.rpm
+    - - ARM64
+      - ovenbird-0.7.0-1.fc44.aarch64-751818c.rpm
+  - format: AppImage
+    files:
+    - - x86_64
+      - Ovenbird-0.7.0-x86_64-751818c.AppImage
+    - - ARM64
+      - Ovenbird-0.7.0-aarch64-751818c.AppImage
+  - format: Snap
+    files:
+    - - x86_64
+      - ovenbird_0.7.0_amd64-751818c.snap
+    - - ARM64
+      - ovenbird_0.7.0_arm64-751818c.snap
+  - format: Flatpak
+    files:
+    - - x86_64
+      - Ovenbird-v0.7.0-x86_64.flatpak
+    - - ARM64
+      - Ovenbird-v0.7.0-aarch64.flatpak
+- platform: Windows
+  packages:
+  - format: EXE
+    files:
+    - - x86_64
+      - Ovenbird-0.7.0-windows-x86_64-setup-751818c.exe
+  - format: ZIP
+    files:
+    - - x86_64
+      - Ovenbird-0.7.0-windows-x86_64-portable-751818c.zip
+- platform: macOS
+  packages:
+  - format: DMG
+    files:
+    - - ARM64
+      - Ovenbird-0.7.0-macos-arm64-751818c.dmg
+  - format: ZIP
+    files:
+    - - ARM64
+      - Ovenbird-0.7.0-macos-arm64-751818c.zip

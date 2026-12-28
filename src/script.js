@@ -120,3 +120,48 @@ if (screenshotRotator) {
 
   startRotation();
 }
+
+const downloads = document.querySelector("[data-package-downloads]");
+
+if (downloads) {
+  const tabList = downloads.querySelector("[data-system-tabs]");
+  const tabs = [...tabList.querySelectorAll("[data-system-tab]")];
+  const panels = [...downloads.querySelectorAll("[data-system-panel]")];
+  const platform = navigator.userAgentData?.platform || navigator.platform;
+  const preferred = /win/i.test(platform) ? "Windows" : /mac/i.test(platform) ? "macOS" : "Linux";
+
+  function selectSystem(index, focus = false) {
+    tabs.forEach((tab, position) => {
+      const selected = position === index;
+      tab.setAttribute("aria-selected", String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      panels[position].hidden = !selected;
+    });
+    if (focus) tabs[index].focus();
+  }
+
+  tabList.setAttribute("role", "tablist");
+  tabs.forEach((tab, index) => {
+    const system = tab.dataset.systemTab;
+    tab.setAttribute("role", "tab");
+    tab.setAttribute("aria-controls", `panel-${system}`);
+    panels[index].setAttribute("role", "tabpanel");
+    panels[index].setAttribute("aria-labelledby", tab.id);
+    tab.addEventListener("click", () => selectSystem(index));
+    tab.addEventListener("keydown", (event) => {
+      const next = {
+        ArrowRight: (index + 1) % tabs.length,
+        ArrowLeft: (index + tabs.length - 1) % tabs.length,
+        Home: 0,
+        End: tabs.length - 1,
+      }[event.key];
+      if (next !== undefined) {
+        event.preventDefault();
+        selectSystem(next, true);
+      }
+    });
+  });
+
+  selectSystem(Math.max(0, tabs.findIndex((tab) => tab.dataset.systemTab === preferred)));
+  tabList.hidden = false;
+}

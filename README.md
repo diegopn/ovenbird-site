@@ -4,13 +4,13 @@ Site do [Ovenbird](https://github.com/diegopn/ovenbird), editor LaTeX nativo par
 
 ## O que o site oferece
 
-- Links para os pacotes Flatpak de Linux em x86_64 e ARM64.
+- Downloads para Linux (RPM, DEB, Snap, AppImage e Flatpak), Windows (EXE e ZIP) e macOS (DMG e ZIP).
 - Apresentação da edição em código e visual, compilação e prévia em PDF.
 - Orientações para organizar projetos e usar a biblioteca BibTeX local.
 - Manuais do usuário em português, inglês e espanhol.
 - Acesso às versões, ao aplicativo e aos guias de uso.
 
-[Manual do usuário (versão 0.6.0)](https://diegopn.github.io/ovenbird-site/manual/): instalação, projetos, edição LaTeX e biblioteca BibTeX.
+[Manual do usuário (versão 0.7.0)](https://diegopn.github.io/ovenbird-site/manual/): instalação, projetos, edição LaTeX e biblioteca BibTeX.
 
 ## Idiomas e rotas
 
@@ -23,6 +23,7 @@ Site do [Ovenbird](https://github.com/diegopn/ovenbird), editor LaTeX nativo par
 
 ## Estrutura
 
+- _data/downloads.yml: nomes dos arquivos publicados na release, agrupados por sistema.
 - _config.yml: domínio, caminho-base, idiomas e dados confirmados do aplicativo.
 - _layouts/default.html: estrutura comum do documento e carregamento dos recursos.
 - _includes/: cabeçalho, rodapé, metadados, dados estruturados e Google Analytics compartilhados.

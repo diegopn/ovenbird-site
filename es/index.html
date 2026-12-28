@@ -25,7 +25,7 @@ navigation:
   theme: "Alternar tema"
   menu: "Abrir menú"
   home: "Volver al inicio de Ovenbird"
-footer_summary: "Editor LaTeX nativo para GNOME · Versión 0.6.0"
+footer_summary: "Editor LaTeX nativo para GNOME · Versión 0.7.0"
 footer_top: "Volver al inicio ↑"
 ---
 <main>
@@ -38,7 +38,7 @@ footer_top: "Volver al inicio ↑"
           <p class="lead">Ovenbird reúne la edición de documentos LaTeX y una biblioteca bibliográfica local en una aplicación creada para GNOME. Tus archivos siguen siendo tuyos: sencillos, portátiles y sin formatos propietarios.</p>
           <a class="button" href="#download">Descarga la aplicación ↓</a>
           <a class="plain" href="#recursos">Descubre las funciones ↓</a>
-          <p class="status"><i></i>Versión 0.6.0 disponible</p>
+          <p class="status"><i></i>Versión 0.7.0 disponible</p>
         </div>
 
         <figure class="preview" data-screenshot-rotator>
@@ -53,32 +53,14 @@ footer_top: "Volver al inicio ↑"
 
     <section class="section" id="download">
       <div class="wrap">
-        <div class="split">
+        <div class="download-heading">
           <div>
             <p class="kicker">01 · Descarga</p>
             <h2>Descarga Ovenbird</h2>
           </div>
-          <div class="download-copy">
-            <p>La versión 0.6.0 está disponible gratuitamente como Flatpak para Linux x86_64 y ARM64.</p>
-            <p>Si Flatpak aún no está configurado en tu equipo, <a class="download-setup-link" href="https://flatpak.org/setup" target="_blank" rel="noopener noreferrer">sigue las instrucciones</a> para preparar tu sistema antes de instalar la aplicación.</p>
-            <div class="download-actions" role="group" aria-label="Descargas por arquitectura">
-              <a class="button download-button" href="{{ site.app_download_url }}" aria-label="Descargar Ovenbird 0.6.0 para Linux x86_64, equipos Intel o AMD">
-                <svg class="download-button-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v3h14v-3"/></svg>
-                <span class="download-button-copy"><span class="download-button-label">Linux x86_64</span><span class="download-button-detail">Equipos Intel / AMD</span></span>
-              </a>
-              <a class="button download-button download-button--outline" href="{{ site.app_download_url_aarch64 }}" aria-label="Descargar Ovenbird 0.6.0 para Linux ARM64, arquitectura aarch64">
-                <svg class="download-button-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v3h14v-3"/></svg>
-                <span class="download-button-copy"><span class="download-button-label">Linux ARM64</span><span class="download-button-detail">ARM · aarch64</span></span>
-              </a>
-            </div>
-          </div>
         </div>
-        <div class="facts download-facts">
-          <span><b>Formato</b>Flatpak</span>
-          <span><b>Plataforma</b>Linux · GNOME</span>
-          <span><b>Licencia</b>GPL-3.0</span>
-          <span><b>Tecnologías</b>GTK 4 · Libadwaita · Rust</span>
-        </div>
+        {% include downloads.html %}
+        <p><a class="download-setup-link" href="https://github.com/diegopn/ovenbird/releases/download/v0.7.0/SHA256SUMS-751818c.txt">Verifica las sumas de integridad con el archivo SHA256SUMS de la versión.</a></p>
       </div>
     </section>
 
