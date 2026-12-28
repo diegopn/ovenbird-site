@@ -1465,3 +1465,23 @@ main :focus-visible {
   width: 24px;
   height: 24px;
 }
+
+@media (min-width: 721px) {
+  [data-system-panel="Linux"] .package-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  [data-system-panel="Linux"] .package-card {
+    grid-column: span 2;
+  }
+
+  [data-system-panel="Linux"] .package-card:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+}
+
+@media (max-width: 720px) {
+  .package-grid {
+    grid-template-columns: 1fr;
+  }
+}
