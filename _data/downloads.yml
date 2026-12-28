@@ -36,17 +36,9 @@
     files:
     - - x86_64
       - Ovenbird-0.7.0-windows-x86_64-setup-751818c.exe
-  - format: ZIP
-    files:
-    - - x86_64
-      - Ovenbird-0.7.0-windows-x86_64-portable-751818c.zip
 - platform: macOS
   packages:
   - format: DMG
     files:
     - - ARM64
       - Ovenbird-0.7.0-macos-arm64-751818c.dmg
-  - format: ZIP
-    files:
-    - - ARM64
-      - Ovenbird-0.7.0-macos-arm64-751818c.zip
