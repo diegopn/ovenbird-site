@@ -1351,7 +1351,7 @@ main :focus-visible {
 /* Downloads */
 .download-heading h2 { margin-bottom: 0; }
 .package-downloads { margin-top: 14px; }
-.download-intro { margin: 0 0 12px; color: var(--muted); font-size: 1rem; }
+.download-intro { margin: 0 0 24px; color: var(--muted); font-size: 1rem; }
 .system-tabs:not([hidden]) {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
