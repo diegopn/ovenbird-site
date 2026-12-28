@@ -1,0 +1,32 @@
+DEB:
+  pt: Ubuntu, Debian e derivados
+  en: Ubuntu, Debian and derivatives
+  es: Ubuntu, Debian y derivados
+RPM:
+  pt: Fedora e distribuições compatíveis
+  en: Fedora and compatible distributions
+  es: Fedora y distribuciones compatibles
+AppImage:
+  pt: Executável portátil para Linux
+  en: Portable Linux executable
+  es: Ejecutable portátil para Linux
+Snap:
+  pt: Pacote para snapd
+  en: Package for snapd
+  es: Paquete para snapd
+Flatpak:
+  pt: Pacote para desktops com Flatpak
+  en: Package for desktops with Flatpak
+  es: Paquete para escritorios con Flatpak
+EXE:
+  pt: Instalador do Windows
+  en: Windows installer
+  es: Instalador de Windows
+DMG:
+  pt: Imagem de disco para Apple Silicon
+  en: Disk image for Apple Silicon
+  es: Imagen de disco para Apple Silicon
+ZIP:
+  pt: Arquivos compactados
+  en: Compressed files
+  es: Archivos comprimidos
