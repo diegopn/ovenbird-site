@@ -1,9 +1,13 @@
 {%- assign release_url = "https://github.com/diegopn/ovenbird/releases/download/v" | append: site.app_version | append: "/" -%}
 {%- assign language = page.lang | slice: 0, 2 -%}
+{%- assign ui = site.data.download_ui[language] -%}
 <div class="package-downloads" data-package-downloads>
-  <div class="system-tabs" data-system-tabs hidden aria-label="{% if language == 'pt' %}Sistema operacional{% elsif language == 'es' %}Sistema operativo{% else %}Operating system{% endif %}">
+  <p class="download-intro">{{ ui.intro }}</p>
+  <div class="system-tabs" data-system-tabs hidden aria-label="{{ ui.systems }}">
     {% for group in site.data.downloads %}
-      <button type="button" id="tab-{{ group.platform }}" data-system-tab="{{ group.platform }}">{% include package-icon.html icon=group.platform %}{{ group.platform }}</button>
+      <button type="button" id="tab-{{ group.platform }}" data-system-tab="{{ group.platform }}">
+        {% include package-icon.html icon=group.platform %}<span>{{ group.platform }}</span>
+      </button>
     {% endfor %}
   </div>
   {% for group in site.data.downloads %}
@@ -12,13 +16,17 @@
       <div class="package-grid">
         {% for package in group.packages %}
           <article class="package-card">
-            <h4>{% include package-icon.html icon=package.format %}{{ package.format }}</h4>
+            <div class="package-card-top">
+              <span class="package-symbol">{% include package-icon.html icon=package.format %}</span>
+              <span class="package-format">{{ package.format }}</span>
+            </div>
+            <h4>{{ ui.titles[package.format] }}</h4>
             <p>{{ site.data.package_descriptions[package.format][language] }}</p>
             <div class="package-links">
               {% for file in package.files %}
-                <a class="package-link" href="{{ release_url }}{{ file[1] }}" aria-label="{% if language == 'pt' %}Baixar{% elsif language == 'es' %}Descargar{% else %}Download{% endif %} {{ package.format }} · {{ file[0] }}">
+                <a class="package-link" href="{{ release_url }}{{ file[1] }}" aria-label="{{ ui.download }} {{ package.format }} · {{ file[0] }}">
                   <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v3h14v-3"/></svg>
-                  {{ file[0] }}
+                  <span>{% if file[0] == 'x86_64' %}{{ ui.architecture }}{% else %}{{ ui.arm }}{% endif %}</span>
                 </a>
               {% endfor %}
             </div>
