@@ -1349,14 +1349,14 @@ main :focus-visible {
 
 
 /* Downloads */
-.package-downloads { margin-top: 24px; }
-.download-intro { margin: 0 0 20px; color: var(--muted); font-size: 1rem; }
+.download-heading h2 { margin-bottom: 0; }
+.package-downloads { margin-top: 14px; }
+.download-intro { margin: 0 0 12px; color: var(--muted); font-size: 1rem; }
 .system-tabs:not([hidden]) {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 4px;
-  width: fit-content;
-  max-width: 100%;
+  width: 100%;
   padding: 5px;
   border: 1px solid var(--body-line);
   border-radius: 0;
