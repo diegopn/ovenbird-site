@@ -1408,36 +1408,47 @@ main :focus-visible {
 }
 .package-card h4 { margin: 0 0 5px; font-size: 1.15rem; line-height: 1.35; }
 .package-card p { margin: 0 0 18px; color: var(--muted); font-size: .9rem; line-height: 1.5; }
-.package-links { display: grid; gap: 8px; width: 100%; margin-top: auto; }
+.brand-icon { width: 22px; height: 22px; flex: 0 0 auto; }
+.download-system-title .brand-icon { width: 24px; height: 24px; }
+.package-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  margin-top: auto;
+}
+.package-links--store { grid-template-columns: 1fr; }
 .package-link {
   display: flex;
   align-items: center;
-  gap: 9px;
-  min-height: 42px;
-  padding: 8px 12px;
+  justify-content: flex-start;
+  gap: 10px;
+  min-width: 0;
+  min-height: 62px;
+  padding: 10px 12px;
   border: 1px solid var(--body-line);
   border-radius: 0;
-  color: var(--ink);
-  font-size: .85rem;
-  font-weight: 700;
-}
-.package-link:first-child { border-color: #557a69; background: #557a69; color: #fff; }
-.package-link:hover { background: var(--body-soft); color: var(--ink); }
-.package-link svg { width: 17px; height: 17px; flex: 0 0 auto; }
-.package-links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-}
-.package-link { justify-content: center; }
-.package-link:disabled {
   background: transparent;
-  border-color: var(--body-line);
-  color: var(--muted);
-  opacity: .6;
-  cursor: not-allowed;
+  color: var(--ink);
+  text-align: left;
 }
-.package-note { color: var(--muted); font-size: .85rem; }
+.package-link-copy { display: grid; min-width: 0; gap: 3px; line-height: 1.2; }
+.package-link-copy strong { font-size: .95rem; font-weight: 800; }
+.package-link-copy small { font-size: .78rem; font-weight: 600; opacity: .8; }
+.package-link:first-child {
+  border-color: #103b2d;
+  background: #103b2d;
+  color: #fff;
+}
+.package-link:hover:not(:disabled) { border-color: var(--body-accent); background: var(--body-soft); color: var(--ink); }
+.package-link:focus-visible { outline: 3px solid var(--body-accent); outline-offset: 3px; }
+:root[data-theme="dark"] .package-link:first-child {
+  border-color: #b8edd0;
+  background: #b8edd0;
+  color: #103b2d;
+}
+:root[data-theme="dark"] .package-link:hover:not(:disabled) { background: var(--body-soft); color: var(--ink); }
+.package-link:disabled { opacity: .6; cursor: not-allowed; }
 @media (max-width: 700px) {
   .download-columns { grid-template-columns: 1fr; }
   .download-system { padding-right: 0; }

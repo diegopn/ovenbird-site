@@ -9,7 +9,7 @@
       {% assign group = site.data.downloads | where: "platform", system | first %}
       <section class="download-system" aria-labelledby="download-{{ system }}">
         <h3 id="download-{{ system }}" class="download-system-title">
-          {% include package-icon.html icon=system %} {{ system }}
+          {% if system == 'Windows' %}{% include brand-icon.html icon='Windows' %}{% else %}{% include package-icon.html icon=system %}{% endif %} {{ system }}
         </h3>
         <div class="download-packages">
           {% assign formats = "DEB,RPM,Snap,EXE" | split: "," %}
@@ -18,24 +18,29 @@
             {% if package %}
               <article class="package-card">
                 <div class="package-card-top">
-                  <span class="package-symbol">{% include package-icon.html icon=package.format %}</span>
-                  <span class="package-format">{{ package.format }}</span>
+                  <span class="package-symbol">{% include brand-icon.html icon=package.format %}</span>
+                  {% unless package.format == 'Snap' %}<span class="package-format">{{ package.format }}</span>{% endunless %}
                 </div>
                 <h4>{{ ui.titles[package.format] }}</h4>
                 <p>{{ site.data.package_descriptions[package.format][language] }}</p>
-                <div class="package-links">
+                <div class="package-links{% if package.format == 'Snap' %} package-links--store{% endif %}">
                   {% if package.format == 'Snap' %}
                     <a class="package-link" href="https://snapcraft.io/ovenbird">{{ ui.store }}</a>
-                    <span class="package-note">x64 · ARM64</span>
                   {% else %}
                     {% for file in package.files %}
                       <a class="package-link" href="{{ release_url }}{{ file[1] | escape }}" aria-label="{{ ui.download }} {{ package.format }} · {{ file[0] }}">
-                        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v3h14v-3"/></svg>
-                        <span>{% if file[0] == 'x86_64' %}x64{% else %}ARM64{% endif %}</span>
+                        {% include brand-icon.html icon=package.format %}
+                        <span class="package-link-copy">
+                          {% if file[0] == 'x86_64' %}
+                            <strong>x64</strong><small>{{ ui.intel }}</small>
+                          {% else %}
+                            <strong>ARM64</strong><small>ARM · aarch64</small>
+                          {% endif %}
+                        </span>
                       </a>
                     {% endfor %}
                     {% if system == 'Windows' %}
-                      <button class="package-link" type="button" disabled>ARM64 · {{ ui.soon }}</button>
+                      <button class="package-link" type="button" disabled>{% include brand-icon.html icon='EXE' %}<span class="package-link-copy"><strong>ARM64</strong><small>{{ ui.soon }}</small></span></button>
                     {% endif %}
                   {% endif %}
                 </div>
