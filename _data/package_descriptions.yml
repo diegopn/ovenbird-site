@@ -19,9 +19,9 @@ Flatpak:
   en: Package for desktops with Flatpak
   es: Paquete para escritorios con Flatpak
 EXE:
-  pt: Instalador do Windows
-  en: Windows installer
-  es: Instalador de Windows
+  pt: Versão alfa em desenvolvimento. Pode apresentar falhas.
+  en: Alpha version in development. May contain bugs.
+  es: Versión alfa en desarrollo. Puede presentar fallos.
 DMG:
   pt: Imagem de disco para Apple Silicon
   en: Disk image for Apple Silicon
