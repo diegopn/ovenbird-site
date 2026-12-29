@@ -1375,6 +1375,7 @@ main :focus-visible {
   flex-direction: column;
   align-items: flex-start;
   min-width: 0;
+  min-height: var(--download-card-height, 0px);
   padding: 22px;
   border: 1px solid var(--body-line);
   border-radius: 0;
@@ -1406,8 +1407,15 @@ main :focus-visible {
   font-weight: 700;
   letter-spacing: .04em;
 }
-.package-card h4 { margin: 0 0 5px; font-size: 1.15rem; line-height: 1.35; }
-.package-card p { margin: 0 0 18px; color: var(--muted); font-size: .9rem; line-height: 1.5; }
+.package-card h4 { width: 100%; min-height: var(--download-title-height, 1.35em); margin: 0 0 5px; font-size: 1.15rem; line-height: 1.35; }
+.package-card p {
+  width: 100%;
+  min-height: var(--download-description-height, 4.5em);
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.5;
+}
 .brand-icon { width: 22px; height: 22px; flex: 0 0 auto; }
 .download-system-title .brand-icon { width: 24px; height: 24px; }
 .package-links {
