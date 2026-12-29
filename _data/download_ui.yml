@@ -8,7 +8,7 @@ pt:
     DEB: "Ubuntu e Debian"
     RPM: "Fedora e derivados"
     Snap: "Snap"
-    EXE: "Instalador Windows"
+    EXE: "Instalador Windows (alfa)"
 en:
   intro: "Choose a package for Linux or Windows."
   download: "Download"
@@ -19,7 +19,7 @@ en:
     DEB: "Ubuntu and Debian"
     RPM: "Fedora and derivatives"
     Snap: "Snap"
-    EXE: "Windows installer"
+    EXE: "Windows installer (alpha)"
 es:
   intro: "Elige un paquete para Linux o Windows."
   download: "Descargar"
@@ -30,4 +30,4 @@ es:
     DEB: "Ubuntu y Debian"
     RPM: "Fedora y derivados"
     Snap: "Snap"
-    EXE: "Instalador de Windows"
+    EXE: "Instalador de Windows (alfa)"
