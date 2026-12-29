@@ -11,9 +11,9 @@ AppImage:
   en: Portable Linux executable
   es: Ejecutable portátil para Linux
 Snap:
-  pt: Pacote para snapd
-  en: Package for snapd
-  es: Paquete para snapd
+  pt: Instale pela Snap Store e receba atualizações automáticas.
+  en: Install from the Snap Store for automatic updates.
+  es: Instala desde Snap Store y recibe actualizaciones automáticas.
 Flatpak:
   pt: Pacote para desktops com Flatpak
   en: Package for desktops with Flatpak
