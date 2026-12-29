@@ -11,9 +11,9 @@ AppImage:
   en: Portable Linux executable
   es: Ejecutable portátil para Linux
 Snap:
-  pt: Instale pela Snap Store e receba atualizações automáticas.
-  en: Install from the Snap Store for automatic updates.
-  es: Instala desde Snap Store y recibe actualizaciones automáticas.
+  pt: Disponível para x64 (Intel/AMD) e ARM64 (aarch64), com atualizações automáticas pela Snap Store.
+  en: Available for x64 (Intel/AMD) and ARM64 (aarch64), with automatic updates through the Snap Store.
+  es: Disponible para x64 (Intel/AMD) y ARM64 (aarch64), con actualizaciones automáticas desde Snap Store.
 Flatpak:
   pt: Pacote para desktops com Flatpak
   en: Package for desktops with Flatpak

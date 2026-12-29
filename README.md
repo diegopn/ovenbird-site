@@ -39,3 +39,5 @@ O repositório usa Jekyll e mantém as páginas publicadas em Settings → Pages
 Para visualizar localmente, instale o Jekyll e execute jekyll serve. A configuração já define o baseurl necessário para testar as mesmas rotas do GitHub Pages.
 
 O seletor de idioma navega entre páginas equivalentes. A preferência de tema claro/escuro é salva no navegador.
+
+Os ícones de Debian, Fedora e Snapcraft usam os vetores do [Simple Icons](https://simpleicons.org/). As marcas pertencem aos respectivos titulares.
