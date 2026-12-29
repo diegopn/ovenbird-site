@@ -9,7 +9,7 @@
       {% assign group = site.data.downloads | where: "platform", system | first %}
       <section class="download-system" aria-labelledby="download-{{ system }}">
         <h3 id="download-{{ system }}" class="download-system-title">
-          {% if system == 'Windows' %}{% include brand-icon.html icon='Windows' %}{% else %}{% include package-icon.html icon=system %}{% endif %} {{ system }}
+          {% include package-icon.html icon=system %} {{ system }}
         </h3>
         <div class="download-packages">
           {% assign formats = "DEB,RPM,Snap,EXE" | split: "," %}
@@ -18,7 +18,7 @@
             {% if package %}
               <article class="package-card">
                 <div class="package-card-top">
-                  <span class="package-symbol">{% include brand-icon.html icon=package.format %}</span>
+                  <span class="package-symbol">{% if package.format == 'EXE' %}{% include package-icon.html icon=package.format %}{% else %}{% include brand-icon.html icon=package.format %}{% endif %}</span>
                   {% unless package.format == 'Snap' %}<span class="package-format">{{ package.format }}</span>{% endunless %}
                 </div>
                 <h4>{{ ui.titles[package.format] }}</h4>
@@ -29,10 +29,9 @@
                   {% else %}
                     {% for file in package.files %}
                       <a class="package-link" href="{{ release_url }}{{ file[1] | escape }}" aria-label="{{ ui.download }} {{ package.format }} · {{ file[0] }}">
-                        {% include brand-icon.html icon=package.format %}
                         <span class="package-link-copy">
                           {% if file[0] == 'x86_64' %}
-                            <strong>x64</strong><small>{{ ui.intel }}</small>
+                            <strong>x86_64</strong><small>{{ ui.intel }}</small>
                           {% else %}
                             <strong>ARM64</strong><small>ARM · aarch64</small>
                           {% endif %}
@@ -40,7 +39,7 @@
                       </a>
                     {% endfor %}
                     {% if system == 'Windows' %}
-                      <button class="package-link" type="button" disabled>{% include brand-icon.html icon='EXE' %}<span class="package-link-copy"><strong>ARM64</strong><small>{{ ui.soon }}</small></span></button>
+                      <button class="package-link" type="button" disabled><span class="package-link-copy"><strong>ARM64</strong><small>{{ ui.soon }}</small></span></button>
                     {% endif %}
                   {% endif %}
                 </div>
