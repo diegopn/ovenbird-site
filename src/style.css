@@ -1352,40 +1352,24 @@ main :focus-visible {
 .download-heading h2 { margin-bottom: 0; }
 .package-downloads { margin-top: 14px; }
 .download-intro { margin: 0 0 24px; color: var(--muted); font-size: 1rem; }
-.system-tabs:not([hidden]) {
+.download-columns {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 4px;
-  width: 100%;
-  padding: 5px;
-  border: 1px solid var(--body-line);
-  border-radius: 0;
-  background: var(--body-soft);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
 }
-.system-tabs button {
-  display: inline-flex;
+.download-system { min-width: 0; padding-right: clamp(20px, 3vw, 44px); }
+.download-system + .download-system {
+  padding-right: 0;
+  padding-left: clamp(20px, 3vw, 44px);
+  border-left: 1px solid var(--body-line);
+}
+.download-system-title {
+  display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 9px;
-  min-height: 44px;
-  padding: 8px 20px;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  color: var(--ink);
-  font-weight: 700;
+  gap: 10px;
+  margin: 0 0 18px;
 }
-.system-tabs button:hover { background: var(--page); }
-.system-tabs button[aria-selected="true"] { background: #557a69; color: #fff; }
-.package-group { margin-top: 22px; }
-.package-group[hidden] { display: none; }
-.system-heading { margin: 0 0 12px; }
-.system-tabs:not([hidden]) ~ .package-group .system-heading { display: none; }
-.package-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
+.download-packages { display: grid; gap: 14px; }
 .package-card {
   display: flex;
   flex-direction: column;
@@ -1440,12 +1424,28 @@ main :focus-visible {
 .package-link:first-child { border-color: #557a69; background: #557a69; color: #fff; }
 .package-link:hover { background: var(--body-soft); color: var(--ink); }
 .package-link svg { width: 17px; height: 17px; flex: 0 0 auto; }
-@media (max-width: 900px) {
-  .package-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.package-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
 }
-@media (max-width: 560px) {
-  .package-grid { grid-template-columns: 1fr; }
-  .system-tabs:not([hidden]) { width: 100%; }
-  .system-tabs button { flex: 1; padding-inline: 8px; }
+.package-link { justify-content: center; }
+.package-link:disabled {
+  background: transparent;
+  border-color: var(--body-line);
+  color: var(--muted);
+  opacity: .6;
+  cursor: not-allowed;
+}
+.package-note { color: var(--muted); font-size: .85rem; }
+@media (max-width: 700px) {
+  .download-columns { grid-template-columns: 1fr; }
+  .download-system { padding-right: 0; }
+  .download-system + .download-system {
+    margin-top: 24px;
+    padding: 24px 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--body-line);
+  }
   .package-card { padding: 18px; }
 }

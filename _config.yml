@@ -7,9 +7,9 @@ permalink: pretty
 markdown: kramdown
 app_version: "0.7.0"
 google_analytics: "G-3RP4FSYR3K"
-app_download_url: "https://github.com/diegopn/ovenbird/releases/download/v0.7.0/Ovenbird-v0.7.0-x86_64.flatpak"
-app_download_url_aarch64: "https://github.com/diegopn/ovenbird/releases/download/v0.7.0/Ovenbird-v0.7.0-aarch64.flatpak"
-app_operating_system: "Linux, Windows, macOS"
+app_download_url: "https://github.com/diegopn/ovenbird/releases/download/v0.7.0/ovenbird_0.7.0_amd64-751818c.deb"
+app_download_url_aarch64: "https://github.com/diegopn/ovenbird/releases/download/v0.7.0/ovenbird_0.7.0_arm64-751818c.deb"
+app_operating_system: "Linux, Windows"
 app_category: DeveloperApplication
 app_price: 0
 manual_author:
