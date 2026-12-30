@@ -4,5 +4,6 @@
     Ovenbird
   </a>
   <span>{{ page.footer_summary | escape }}</span>
+  <a href="{{ '/privacy/' | relative_url }}{% if page.lang == 'en' %}#en{% elsif page.lang == 'es' %}#es{% endif %}">{% if page.lang == 'en' %}Privacy{% elsif page.lang == 'es' %}Privacidad{% else %}Privacidade{% endif %}</a>
   <a href="#topo">{{ page.footer_top | escape }}</a>
 </footer>
