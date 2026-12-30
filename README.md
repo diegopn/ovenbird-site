@@ -4,7 +4,7 @@ Site do [Ovenbird](https://github.com/diegopn/ovenbird), editor LaTeX nativo par
 
 ## O que o site oferece
 
-- Downloads para Linux (RPM, DEB, Snap, AppImage e Flatpak), Windows (EXE e ZIP) e macOS (DMG e ZIP).
+- Downloads para Linux (DEB e RPM), acesso à Snap Store e instalador EXE para Windows x64. Windows ARM64 é exibido como em breve.
 - Apresentação da edição em código e visual, compilação e prévia em PDF.
 - Orientações para organizar projetos e usar a biblioteca BibTeX local.
 - Manuais do usuário em português, inglês e espanhol.
@@ -39,3 +39,5 @@ O repositório usa Jekyll e mantém as páginas publicadas em Settings → Pages
 Para visualizar localmente, instale o Jekyll e execute jekyll serve. A configuração já define o baseurl necessário para testar as mesmas rotas do GitHub Pages.
 
 O seletor de idioma navega entre páginas equivalentes. A preferência de tema claro/escuro é salva no navegador.
+
+Os ícones de Debian, Fedora e Snapcraft usam os vetores do [Simple Icons](https://simpleicons.org/). As marcas pertencem aos respectivos titulares.

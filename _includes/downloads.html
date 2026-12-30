@@ -1,38 +1,53 @@
 {%- assign release_url = "https://github.com/diegopn/ovenbird/releases/download/v" | append: site.app_version | append: "/" -%}
 {%- assign language = page.lang | slice: 0, 2 -%}
 {%- assign ui = site.data.download_ui[language] -%}
-<div class="package-downloads" data-package-downloads>
+<div class="package-downloads">
   <p class="download-intro">{{ ui.intro }}</p>
-  <div class="system-tabs" data-system-tabs hidden aria-label="{{ ui.systems }}">
-    {% for group in site.data.downloads %}
-      <button type="button" id="tab-{{ group.platform }}" data-system-tab="{{ group.platform }}">
-        {% include package-icon.html icon=group.platform %}<span>{{ group.platform }}</span>
-      </button>
+  <div class="download-columns">
+    {% assign systems = "Linux,Windows" | split: "," %}
+    {% for system in systems %}
+      {% assign group = site.data.downloads | where: "platform", system | first %}
+      <section class="download-system" aria-labelledby="download-{{ system }}">
+        <h3 id="download-{{ system }}" class="download-system-title">
+          {% include package-icon.html icon=system %} {{ system }}
+        </h3>
+        <div class="download-packages">
+          {% assign formats = "DEB,RPM,Snap,EXE" | split: "," %}
+          {% for format in formats %}
+            {% assign package = group.packages | where: "format", format | first %}
+            {% if package %}
+              <article class="package-card">
+                <div class="package-card-top">
+                  <span class="package-symbol">{% if package.format == 'EXE' %}{% include package-icon.html icon=package.format %}{% else %}{% include brand-icon.html icon=package.format %}{% endif %}</span>
+                  {% unless package.format == 'Snap' %}<span class="package-format">{{ package.format }}</span>{% endunless %}
+                </div>
+                <h4>{{ ui.titles[package.format] }}</h4>
+                <p>{{ site.data.package_descriptions[package.format][language] }}</p>
+                <div class="package-links{% if package.format == 'Snap' %} package-links--store{% endif %}">
+                  {% if package.format == 'Snap' %}
+                    <a class="package-link" href="https://snapcraft.io/ovenbird">{{ ui.store }}</a>
+                  {% else %}
+                    {% for file in package.files %}
+                      <a class="package-link" href="{{ release_url }}{{ file[1] | escape }}" aria-label="{{ ui.download }} {{ package.format }} · {{ file[0] }}">
+                        <span class="package-link-copy">
+                          {% if file[0] == 'x86_64' %}
+                            <strong>x86_64</strong><small>{{ ui.intel }}</small>
+                          {% else %}
+                            <strong>ARM64</strong><small>ARM · aarch64</small>
+                          {% endif %}
+                        </span>
+                      </a>
+                    {% endfor %}
+                    {% if system == 'Windows' %}
+                      <button class="package-link" type="button" disabled><span class="package-link-copy"><strong>ARM64</strong><small>{{ ui.soon }}</small></span></button>
+                    {% endif %}
+                  {% endif %}
+                </div>
+              </article>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </section>
     {% endfor %}
   </div>
-  {% for group in site.data.downloads %}
-    <section class="package-group" id="panel-{{ group.platform }}" data-system-panel="{{ group.platform }}">
-      <h3 class="system-heading">{{ group.platform }}</h3>
-      <div class="package-grid">
-        {% for package in group.packages %}
-          <article class="package-card">
-            <div class="package-card-top">
-              <span class="package-symbol">{% include package-icon.html icon=package.format %}</span>
-              <span class="package-format">{{ package.format }}</span>
-            </div>
-            <h4>{{ ui.titles[package.format] }}</h4>
-            <p>{{ site.data.package_descriptions[package.format][language] }}</p>
-            <div class="package-links">
-              {% for file in package.files %}
-                <a class="package-link" href="{{ release_url }}{{ file[1] }}" aria-label="{{ ui.download }} {{ package.format }} · {{ file[0] }}">
-                  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 17v3h14v-3"/></svg>
-                  <span>{% if file[0] == 'x86_64' %}{{ ui.architecture }}{% else %}{{ ui.arm }}{% endif %}</span>
-                </a>
-              {% endfor %}
-            </div>
-          </article>
-        {% endfor %}
-      </div>
-    </section>
-  {% endfor %}
 </div>

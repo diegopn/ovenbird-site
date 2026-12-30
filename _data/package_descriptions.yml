@@ -11,17 +11,17 @@ AppImage:
   en: Portable Linux executable
   es: Ejecutable portátil para Linux
 Snap:
-  pt: Pacote para snapd
-  en: Package for snapd
-  es: Paquete para snapd
+  pt: Disponível para x64 (Intel/AMD) e ARM64 (aarch64), com atualizações automáticas pela Snap Store.
+  en: Available for x64 (Intel/AMD) and ARM64 (aarch64), with automatic updates through the Snap Store.
+  es: Disponible para x64 (Intel/AMD) y ARM64 (aarch64), con actualizaciones automáticas desde Snap Store.
 Flatpak:
   pt: Pacote para desktops com Flatpak
   en: Package for desktops with Flatpak
   es: Paquete para escritorios con Flatpak
 EXE:
-  pt: Instalador do Windows
-  en: Windows installer
-  es: Instalador de Windows
+  pt: Versão alfa em desenvolvimento. Pode apresentar falhas.
+  en: Alpha version in development. May contain bugs.
+  es: Versión alfa en desarrollo. Puede presentar fallos.
 DMG:
   pt: Imagem de disco para Apple Silicon
   en: Disk image for Apple Silicon

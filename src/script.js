@@ -121,47 +121,49 @@ if (screenshotRotator) {
   startRotation();
 }
 
-const downloads = document.querySelector("[data-package-downloads]");
+const downloadColumns = document.querySelector(".download-columns");
 
-if (downloads) {
-  const tabList = downloads.querySelector("[data-system-tabs]");
-  const tabs = [...tabList.querySelectorAll("[data-system-tab]")];
-  const panels = [...downloads.querySelectorAll("[data-system-panel]")];
-  const platform = navigator.userAgentData?.platform || navigator.platform;
-  const preferred = /win/i.test(platform) ? "Windows" : /mac/i.test(platform) ? "macOS" : "Linux";
+if (downloadColumns) {
+  const cards = [...downloadColumns.querySelectorAll(".package-card")];
+  let lastWidth = 0;
+  let frame;
 
-  function selectSystem(index, focus = false) {
-    tabs.forEach((tab, position) => {
-      const selected = position === index;
-      tab.setAttribute("aria-selected", String(selected));
-      tab.tabIndex = selected ? 0 : -1;
-      panels[position].hidden = !selected;
-    });
-    if (focus) tabs[index].focus();
+  function alignDownloadCards() {
+    const properties = [
+      "--download-title-height",
+      "--download-description-height",
+      "--download-card-height",
+    ];
+    properties.forEach((property) => downloadColumns.style.removeProperty(property));
+
+    const maximumHeight = (selector) =>
+      Math.ceil(Math.max(0, ...cards.map((card) =>
+        card.querySelector(selector).getBoundingClientRect().height,
+      )));
+
+    const titleHeight = maximumHeight("h4");
+    const descriptionHeight = maximumHeight("p");
+    downloadColumns.style.setProperty(properties[0], `${titleHeight}px`);
+    downloadColumns.style.setProperty(properties[1], `${descriptionHeight}px`);
+    const cardHeight = Math.ceil(Math.max(0, ...cards.map((card) =>
+      card.getBoundingClientRect().height,
+    )));
+    downloadColumns.style.setProperty(properties[2], `${cardHeight}px`);
   }
 
-  tabList.setAttribute("role", "tablist");
-  tabs.forEach((tab, index) => {
-    const system = tab.dataset.systemTab;
-    tab.setAttribute("role", "tab");
-    tab.setAttribute("aria-controls", `panel-${system}`);
-    panels[index].setAttribute("role", "tabpanel");
-    panels[index].setAttribute("aria-labelledby", tab.id);
-    tab.addEventListener("click", () => selectSystem(index));
-    tab.addEventListener("keydown", (event) => {
-      const next = {
-        ArrowRight: (index + 1) % tabs.length,
-        ArrowLeft: (index + tabs.length - 1) % tabs.length,
-        Home: 0,
-        End: tabs.length - 1,
-      }[event.key];
-      if (next !== undefined) {
-        event.preventDefault();
-        selectSystem(next, true);
-      }
-    });
-  });
+  function scheduleAlignment() {
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(alignDownloadCards);
+  }
 
-  selectSystem(Math.max(0, tabs.findIndex((tab) => tab.dataset.systemTab === preferred)));
-  tabList.hidden = false;
+  const observer = new ResizeObserver(([entry]) => {
+    const width = entry.contentRect.width;
+    if (width !== lastWidth) {
+      lastWidth = width;
+      scheduleAlignment();
+    }
+  });
+  observer.observe(downloadColumns);
+  document.fonts.ready.then(scheduleAlignment);
+  scheduleAlignment();
 }
