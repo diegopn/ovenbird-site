@@ -1,4 +1,10 @@
 pt:
+  microsoft_store: "Acessar Microsoft Store"
+  facts:
+    formats: "Formatos"
+    platforms: "Plataformas"
+    license: "Licença"
+    technologies: "Tecnologias"
   intro: "Escolha seu pacote para Linux ou Windows."
   download: "Baixar"
   store: "Acessar Snap Store"
@@ -10,6 +16,12 @@ pt:
     Snap: "Snap"
     EXE: "Instalador Windows (alfa)"
 en:
+  microsoft_store: "Visit Microsoft Store"
+  facts:
+    formats: "Formats"
+    platforms: "Platforms"
+    license: "License"
+    technologies: "Technologies"
   intro: "Choose a package for Linux or Windows."
   download: "Download"
   store: "Visit Snap Store"
@@ -21,6 +33,12 @@ en:
     Snap: "Snap"
     EXE: "Windows installer (alpha)"
 es:
+  microsoft_store: "Visitar Microsoft Store"
+  facts:
+    formats: "Formatos"
+    platforms: "Plataformas"
+    license: "Licencia"
+    technologies: "Tecnologías"
   intro: "Elige un paquete para Linux o Windows."
   download: "Descargar"
   store: "Visitar Snap Store"
