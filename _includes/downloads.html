@@ -17,12 +17,14 @@
             {% assign package = group.packages | where: "format", format | first %}
             {% if package %}
               <article class="package-card">
-                <div class="package-card-top">
+                <div class="package-card-heading">
                   <span class="package-symbol">{% if package.format == 'EXE' %}{% include package-icon.html icon=package.format %}{% else %}{% include brand-icon.html icon=package.format %}{% endif %}</span>
+                  <div class="package-copy">
+                    <h4>{{ ui.titles[package.format] }}</h4>
+                    <p>{{ site.data.package_descriptions[package.format][language] }}</p>
+                  </div>
                   {% unless package.format == 'Snap' %}<span class="package-format">{{ package.format }}</span>{% endunless %}
                 </div>
-                <h4>{{ ui.titles[package.format] }}</h4>
-                <p>{{ site.data.package_descriptions[package.format][language] }}</p>
                 <div class="package-links{% if package.format == 'Snap' %} package-links--store{% endif %}">
                   {% if package.format == 'Snap' %}
                     <a class="package-link" href="https://snapcraft.io/ovenbird">{{ ui.store }}</a>
@@ -43,6 +45,9 @@
                     {% endif %}
                   {% endif %}
                 </div>
+                {% if package.format == 'EXE' %}
+                  <a class="package-store-link" href="https://apps.microsoft.com/detail/9N4DR8S8J2X8">{{ ui.microsoft_store }} <span aria-hidden="true">↗</span></a>
+                {% endif %}
               </article>
             {% endif %}
           {% endfor %}
@@ -50,4 +55,10 @@
       </section>
     {% endfor %}
   </div>
+  <dl class="download-facts">
+    <div><dt>{{ ui.facts.formats }}</dt><dd>DEB · RPM · Snap · EXE</dd></div>
+    <div><dt>{{ ui.facts.platforms }}</dt><dd>Linux · Windows</dd></div>
+    <div><dt>{{ ui.facts.license }}</dt><dd>GPL-3.0-or-later</dd></div>
+    <div><dt>{{ ui.facts.technologies }}</dt><dd>GTK 4 · Libadwaita · Rust</dd></div>
+  </dl>
 </div>

@@ -4,7 +4,7 @@ Site do [Ovenbird](https://github.com/diegopn/ovenbird), editor LaTeX nativo par
 
 ## O que o site oferece
 
-- Downloads para Linux (DEB e RPM), acesso à Snap Store e instalador EXE para Windows x64. Windows ARM64 é exibido como em breve.
+- Downloads para Linux (DEB e RPM), acesso à Snap Store e instalador EXE para Windows x64, com link para a Microsoft Store. Windows ARM64 é exibido como em breve.
 - Apresentação da edição em código e visual, compilação e prévia em PDF.
 - Orientações para organizar projetos e usar a biblioteca BibTeX local.
 - Manuais do usuário em português, inglês e espanhol.
