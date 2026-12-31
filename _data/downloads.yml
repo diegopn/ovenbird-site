@@ -24,12 +24,6 @@
       - ovenbird_0.7.0_amd64-751818c.snap
     - - ARM64
       - ovenbird_0.7.0_arm64-751818c.snap
-  - format: Flatpak
-    files:
-    - - x86_64
-      - Ovenbird-v0.7.0-x86_64.flatpak
-    - - ARM64
-      - Ovenbird-v0.7.0-aarch64.flatpak
 - platform: Windows
   packages:
   - format: EXE

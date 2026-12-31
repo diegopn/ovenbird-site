@@ -28,7 +28,7 @@ navigation:
 footer_summary: "Manual de usuario · Edición 1"
 footer_top: "Volver al inicio ↑"
 body_class: "manual-page"
-modified_at: "2026-11-29"
+modified_at: "2026-12-30"
 published_at: "2026-10-21"
 ---
 <main>
@@ -49,7 +49,7 @@ published_at: "2026-10-21"
           
           <span><b>Versión de la aplicación</b>0.7.0</span>
           
-          <span><b>Actualizado</b><time datetime="2026-11-29">29 de noviembre de 2026</time></span>
+          <span><b>Actualizado</b><time datetime="2026-12-30">30 de diciembre de 2026</time></span>
           <span><b>Publicado por primera vez</b><time datetime="2026-10-21">21 de octubre de 2026</time></span>
           
           <span class="manual-meta-author"><b>Autoría del manual</b>Diego Pereira do Nascimento · <a href="https://orcid.org/0009-0008-6487-9890" target="_blank" rel="noopener noreferrer">ORCID 0009-0008-6487-9890</a></span>
@@ -114,41 +114,14 @@ published_at: "2026-10-21"
             <p class="kicker">02 · Instalación</p>
             <h2>Requisitos e instalación</h2>
           </header>
-          
+          <p>En la <a href="{{ '/' | relative_url }}es/#download">página de descargas</a>, elige el paquete para tu sistema. En Linux, comprueba si el equipo usa x86_64 o ARM64 antes de descargarlo.</p>
           <ul>
-            
-            <li>El paquete Flatpak publicado está disponible para Linux x86_64 y ARM64 (aarch64).</li>
-            
-            <li>Es necesario tener Flatpak instalado y configurado. El paquete usa el runtime <code>org.gnome.Platform</code> versión 51. El archivo de instalación no incluye este runtime, por lo que Flatpak quizá tenga que descargarlo de una fuente configurada en el sistema.</li>
-            
-            <li>La versión Flatpak 0.7.0 incluye Tectonic para compilar documentos. La primera compilación puede necesitar descargar archivos de soporte del motor LaTeX.</li>
-          
+            <li><strong>Ubuntu y Debian:</strong> descarga el archivo .deb y ábrelo en el gestor de paquetes del sistema. Desde la carpeta del archivo, puedes ejecutar <code>sudo apt install ./archivo.deb</code>, sustituyendo el nombre por el del paquete descargado.</li>
+            <li><strong>Fedora y derivados:</strong> descarga el archivo .rpm y ábrelo en el gestor de software. Desde la carpeta del archivo, usa <code>sudo dnf install ./archivo.rpm</code> con el nombre correcto.</li>
+            <li><strong>Snap:</strong> sigue el enlace a Snap Store en la página de descargas y sus instrucciones de instalación.</li>
+            <li><strong>Windows:</strong> descarga el instalador x86_64 o sigue el enlace a Microsoft Store en la página de descargas. Abre el instalador y sigue los pasos indicados.</li>
           </ul>
-          
-          <p>Si aún no tienes Flatpak configurado, consulta las <a href="https://flatpak.org/setup" target="_blank" rel="noopener noreferrer">instrucciones de configuración de Flatpak</a> para preparar el sistema. La <a href="https://docs.flatpak.org/en/latest/single-file-bundles.html" target="_blank" rel="noopener noreferrer">documentación oficial sobre paquetes Flatpak de archivo único</a> explica cómo instalarlos directamente e indica que este tipo de paquete no incluye sus dependencias.</p>
-          
-          <p><a href="{{ '/es/' | relative_url }}#download">Consulta todos los formatos en la página de descargas</a></p>
-          <p class="manual-download"><a class="button" href="{{ site.app_download_url }}">Descargar Ovenbird 0.7.0 para Linux Flatpak x86_64</a></p>
-          <p><a href="{{ site.app_download_url_aarch64 }}">Descargar Ovenbird 0.7.0 para Linux Flatpak ARM64 (aarch64)</a></p>
-          
-          <ol>
-            
-            <li>Descarga el archivo <strong>Ovenbird-v0.7.0-x86_64.flatpak</strong>.</li>
-            
-            <li>Si está en la carpeta Descargas, abre una terminal y ejecuta:</li>
-          
-          </ol>
-          
-          <pre class="manual-code"><code>flatpak install --user "$HOME/Downloads/Ovenbird-v0.7.0-x86_64.flatpak"</code></pre>
-          
-          <ol start="3">
-            
-            <li>Confirma la instalación cuando se te solicite. Después, abre Ovenbird desde el menú de aplicaciones del sistema.</li>
-          
-          </ol>
-          
-          <p>Si el archivo está en otra carpeta, sustituye la ruta del comando por la ubicación donde lo guardaste. Para iniciar la aplicación desde una terminal después de instalarla, ejecuta <code>flatpak run io.github.diegopn.ovenbird</code>.</p>
-          
+          <p>Después de instalar, abre Ovenbird desde el menú de aplicaciones del sistema. Para compilar documentos, necesitas un motor LaTeX como latexmk, pdflatex o Tectonic.</p>
           <figure class="manual-shot">
             
             <a class="manual-shot-link" href="{{ '/manual/screenshots/about-v020.png' | relative_url }}" aria-label="Abrir imagen en tamaño original: Ventana Acerca de Ovenbird con la versión 0.2.0 y enlaces del proyecto.">
@@ -271,7 +244,7 @@ published_at: "2026-10-21"
           
           <h3>Compilar y ver el PDF</h3>
           
-          <p>Pulsa <strong>Compilar (Compile)</strong> o usa el atajo <strong>Ctrl+Shift+R</strong>. Ovenbird busca <code>latexmk</code>, <code>pdflatex</code> o Tectonic; la versión Flatpak 0.7.0 incluye Tectonic. Cuando la compilación termina correctamente, el PDF aparece en el área de vista previa. Consulta el estado de compilación para identificar mensajes de error.</p>
+          <p>Pulsa <strong>Compilar (Compile)</strong> o usa el atajo <strong>Ctrl+Shift+R</strong>. Ovenbird busca <code>latexmk</code>, <code>pdflatex</code> o Tectonic. Cuando la compilación termina correctamente, el PDF aparece en el área de vista previa. Consulta el estado de compilación para identificar mensajes de error.</p>
           
           <figure class="manual-shot">
             
@@ -408,12 +381,8 @@ published_at: "2026-10-21"
           
           <p>Los documentos y archivos de cada proyecto se guardan en la carpeta elegida al crear o abrir el proyecto. La biblioteca y la configuración de la aplicación se guardan por separado de los archivos del proyecto.</p>
           
-          <p>En una instalación estándar de Flatpak, los datos locales se guardan en <code>~/.var/app/io.github.diegopn.ovenbird/data/ovenbird/</code>. Esta carpeta contiene la biblioteca <code>library.bib</code> y archivos auxiliares de etiquetas y autores, como <code>tags.json</code>, <code>authors.json</code> y <code>author_profiles.json</code>. La configuración se guarda en <code>~/.var/app/io.github.diegopn.ovenbird/config/ovenbird/settings.json</code>.</p>
-          
-          <p>Para hacer una copia de seguridad completa, cierra Ovenbird y copia toda la carpeta del proyecto, además de las carpetas <code>data/ovenbird/</code> y <code>config/ovenbird/</code> de estas rutas. Para guardar solo una copia portátil de las referencias bibliográficas, usa <strong>Exportar referencias</strong> y guarda el archivo .bib en otro lugar.</p>
-          
-          <p>Flatpak usa directorios de datos y configuración propios para cada aplicación. Consulta la <a href="https://docs.flatpak.org/en/latest/conventions.html" target="_blank" rel="noopener noreferrer">documentación de Flatpak sobre los directorios XDG.</a>.</p>
-        
+          <p>En Linux, la biblioteca se guarda normalmente en <code>~/.local/share/ovenbird/</code> y la configuración en <code>~/.config/ovenbird/settings.json</code>. Si definiste XDG_DATA_HOME o XDG_CONFIG_HOME, la aplicación usa esos directorios. La biblioteca incluye <code>library.bib</code> y archivos auxiliares como <code>tags.json</code>, <code>authors.json</code> y <code>author_profiles.json</code>.</p>
+          <p>Para hacer una copia completa, cierra Ovenbird y copia las carpetas del proyecto, la biblioteca y la configuración. Para guardar solo las referencias en un archivo portátil, usa <strong>Exportar referencias</strong> y guarda el .bib en otro lugar.</p>
         </section>
 
         
@@ -429,12 +398,9 @@ published_at: "2026-10-21"
           <p>Si la carpeta del proyecto se movió o eliminó, Ovenbird no podrá restaurarla al iniciar. Vuelve a abrirla con <strong>Abrir proyecto</strong> o <strong>Ctrl+Alt+O</strong> . También puedes desactivar <strong>Volver a abrir el último proyecto al iniciar</strong> en Preferencias.</p>
           
           <h3>El paquete no se instala</h3>
-          
-          <p>Comprueba que Flatpak esté instalado y configurado y que el sistema pueda obtener el runtime GNOME Platform 51 que requiere el paquete. El archivo .flatpak no incluye dependencias, por lo que puede ser necesario descargarlas de una fuente Flatpak configurada.</p>
-          
+          <p>Comprueba que el paquete corresponda a tu sistema y a la arquitectura del equipo. Si el gestor de paquetes informa de dependencias ausentes, revisa el mensaje y los repositorios configurados.</p>
           <h3>La compilación indica que no se encontró un motor LaTeX</h3>
-          
-          <p>El paquete publicado incluye Tectonic. Si utilizas una compilación instalada de otra forma, Ovenbird también busca <code>latexmk</code> y <code>pdflatex</code>. La primera compilación con Tectonic puede necesitar descargar archivos de soporte.</p>
+          <p>Comprueba que latexmk, pdflatex o Tectonic esté instalado y disponible en el PATH del sistema. La primera compilación con Tectonic puede necesitar descargar archivos de soporte.</p>
           
           <h3>El modo Visual no abre el documento</h3>
           
@@ -466,7 +432,7 @@ published_at: "2026-10-21"
             
             <div><dt>Versión documentada</dt><dd>0.7.0</dd></div>
             
-            <div><dt>Plataforma y paquete</dt><dd>Linux · GNOME Platform 51 · Flatpak x86_64 y ARM64</dd></div>
+            <div><dt>Plataforma y paquete</dt><dd>Linux · DEB, RPM y Snap · Windows · EXE</dd></div>
             
             <div><dt>Licencia de la aplicación</dt><dd>GNU GPL versión 3 o posterior (GPL-3.0-or-later)</dd></div>
             
@@ -484,7 +450,7 @@ published_at: "2026-10-21"
             
             <div><dt>Versión de la aplicación descrita</dt><dd>0.7.0</dd></div>
             
-            <div><dt>Actualización de esta edición</dt><dd><time datetime="2026-11-29">29 de noviembre de 2026</time></dd></div>
+            <div><dt>Actualización de esta edición</dt><dd><time datetime="2026-12-30">30 de diciembre de 2026</time></dd></div>
             
             <div><dt>Primer registro en el repositorio</dt><dd>9 de octubre de 2026</dd></div>
             
@@ -502,8 +468,7 @@ published_at: "2026-10-21"
             
             <li><a href="https://github.com/diegopn/ovenbird/issues/new" target="_blank" rel="noopener noreferrer">Informar de un problema</a></li>
             
-            <li><a href="{{ site.app_download_url }}" target="_blank" rel="noopener noreferrer">Descargar el paquete x86_64 de la versión 0.7.0</a></li>
-            <li><a href="{{ site.app_download_url_aarch64 }}" target="_blank" rel="noopener noreferrer">Descargar el paquete ARM64 (aarch64) de la versión 0.7.0</a></li>
+            <li><a href="{{ '/es/' | relative_url }}#download">Ver opciones de descarga</a></li>
           
           </ul>
           
