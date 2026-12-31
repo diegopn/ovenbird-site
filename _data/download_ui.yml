@@ -21,7 +21,7 @@ en:
   soon: "Coming soon"
   titles:
     DEB: "Ubuntu and Debian"
-    RPM: "Fedora and derivatives"
+    RPM: "Fedora family"
     Snap: "Snap"
     EXE: "Windows installer"
 es:
