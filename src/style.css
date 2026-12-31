@@ -188,11 +188,14 @@ p { margin-bottom: 1em; }
 .intro > p { margin: 0; max-width: 56ch; color: var(--muted); font-size: 1.05rem; }
 .home-workflow .wrap {
   display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .85fr);
+  grid-template-areas: "copy media" "cards cards";
   align-items: center; gap: clamp(24px, 4vw, 60px);
 }
-.home-workflow .intro { display: grid; grid-template-columns: 1fr; gap: 12px; }
-.home-writing-illustration { width: 100%; max-width: 560px; margin: 0; justify-self: end; }
-.home-workflow-grid { grid-column: 1 / -1; }
+.home-workflow-copy { grid-area: copy; }
+.home-workflow-copy h2 { margin-bottom: 14px; }
+.home-workflow-copy > p:last-child { max-width: 55ch; margin: 0; color: var(--muted); font-size: 1.1rem; }
+.home-writing-illustration { grid-area: media; width: 100%; max-width: 560px; margin: 0; justify-self: end; }
+.home-workflow-grid { grid-area: cards; }
 .principles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
 .home-creator { background: var(--wash); border-block: 1px solid var(--line); padding-block: clamp(40px, 5vw, 76px); }
 .creator-row { display: flex; align-items: center; gap: clamp(20px, 3vw, 44px); }
@@ -303,6 +306,7 @@ p { margin-bottom: 1em; }
   .main-nav a { padding: 9px 10px; border-radius: 8px; }
   .main-nav a:hover { background: var(--soft); }
   .hero-grid, .split, .home-feature-media, .home-workflow .wrap { grid-template-columns: 1fr; }
+  .home-workflow .wrap { grid-template-areas: "copy" "media" "cards"; }
   .home-writing-illustration { justify-self: start; }
   .hero-grid { gap: 26px; }
   .home-hero-media { max-width: 650px; }
