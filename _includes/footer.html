@@ -4,7 +4,7 @@
       <img src="{{ '/src/assets/images/favicon.svg' | relative_url }}" alt="" width="26" height="26">
       Ovenbird
     </a>
-    <span class="footer-summary">{{ page.footer_summary | escape }}</span>
+    <span class="footer-summary">{{ page.footer_summary | escape }}{% if page.page_kind == 'home' %} · {% if page.lang == 'en' %}Version{% elsif page.lang == 'es' %}Versión{% else %}Versão{% endif %} {{ site.app_version }}{% endif %}</span>
   </div>
   <nav class="footer-links" aria-label="{% if page.lang == 'en' %}Footer links{% elsif page.lang == 'es' %}Enlaces del pie de página{% else %}Links do rodapé{% endif %}">
     <a href="{{ '/privacy/' | relative_url }}{% if page.lang == 'en' %}#en{% elsif page.lang == 'es' %}#es{% endif %}"{% if page.page_kind == 'privacy' %} aria-current="page"{% endif %}>{% if page.lang == 'en' %}Privacy{% elsif page.lang == 'es' %}Privacidad{% else %}Privacidade{% endif %}</a>
