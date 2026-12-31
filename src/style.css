@@ -1375,9 +1375,10 @@ main :focus-visible {
 }
 .package-card-heading {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 8px;
 }
+.package-card-copy { flex: 1; min-width: 0; }
 .package-symbol {
   display: grid;
   width: 32px;
@@ -1389,9 +1390,7 @@ main :focus-visible {
 }
 .package-icon, .brand-icon { width: 20px; height: 20px; flex: 0 0 auto; }
 .package-card-heading h4 {
-  flex: 1;
-  min-width: 0;
-  margin: 0;
+  margin: 0 0 4px;
   font-size: 1rem;
   line-height: 1.3;
 }
