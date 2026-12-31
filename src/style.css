@@ -1405,7 +1405,6 @@ main :focus-visible {
 }
 .package-description {
   margin: 0;
-  padding-left: 40px;
   color: var(--muted);
   font-size: .875rem;
   line-height: 1.45;
@@ -1462,12 +1461,13 @@ main :focus-visible {
 .download-facts {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1px;
   margin: 26px 0 0;
-  border: 1px solid var(--body-line);
-  background: var(--body-line);
+  padding-top: 16px;
+  border-top: 1px solid var(--body-line);
 }
-.download-facts > div { min-width: 0; padding: 12px 16px; background: var(--body-hero); }
+.download-facts > div { min-width: 0; padding: 0 16px; }
+.download-facts > div:first-child { padding-left: 0; }
+.download-facts > div + div { border-left: 1px solid var(--body-line); }
 .download-facts dt {
   font-size: .65rem;
   font-weight: 700;
@@ -1490,12 +1490,12 @@ main :focus-visible {
 }
 @media (max-width: 620px) {
   .download-system--linux .download-packages { grid-template-columns: 1fr; }
-  .download-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .download-facts > div { padding: 10px 12px; }
+  .download-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 16px; }
+  .download-facts > div { padding: 0 12px; }
+  .download-facts > div:nth-child(odd) { padding-left: 0; border-left: 0; }
 }
 @media (max-width: 380px) {
   .package-symbol { width: 26px; height: 26px; flex-basis: 26px; }
   .package-card-heading { gap: 6px; }
   .package-card-heading h4 { font-size: .95rem; }
-  .package-description { padding-left: 32px; }
 }
