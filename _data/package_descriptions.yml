@@ -15,9 +15,9 @@ Snap:
   en: Install and update via the Snap Store.
   es: Instalación y actualizaciones desde Snap Store.
 EXE:
-  pt: Versão alfa em desenvolvimento. Pode apresentar falhas.
-  en: Alpha version in development. May contain bugs.
-  es: Versión alfa en desarrollo. Puede presentar fallos.
+  pt: Instalador para Windows x86_64 e ARM64.
+  en: Installer for Windows x86_64 and ARM64.
+  es: Instalador para Windows x86_64 y ARM64.
 DMG:
   pt: Imagem de disco para Apple Silicon
   en: Disk image for Apple Silicon
