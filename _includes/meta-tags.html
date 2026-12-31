@@ -12,10 +12,12 @@
 <meta name="description" content="{{ meta_description | escape }}">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="{{ canonical_url | escape }}">
+{% unless page.page_kind == "privacy" %}
 <link rel="alternate" hreflang="pt-BR" href="{{ page.translations.pt | absolute_url }}">
 <link rel="alternate" hreflang="en" href="{{ page.translations.en | absolute_url }}">
 <link rel="alternate" hreflang="es" href="{{ page.translations.es | absolute_url }}">
 <link rel="alternate" hreflang="x-default" href="{{ page.translations.pt | absolute_url }}">
+{% endunless %}
 <meta property="og:locale" content="{{ social_locale | escape }}">
 <meta property="og:type" content="{{ social_type }}">
 <meta property="og:title" content="{{ meta_title | escape }}">

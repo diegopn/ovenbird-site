@@ -4,6 +4,37 @@ const menuToggle = document.querySelector("[data-menu-toggle]");
 const themeToggle = document.querySelector("[data-theme-toggle]");
 const themeColor = document.querySelector('meta[name="theme-color"]');
 
+const homeSections = [
+  { "pt-BR": "inicio", en: "home", es: "inicio" },
+  { "pt-BR": "download", en: "download", es: "download" },
+  { "pt-BR": "recursos", en: "features", es: "recursos" },
+  { "pt-BR": "fluxo", en: "flow", es: "flujo" },
+  { "pt-BR": "criador", en: "creator", es: "creador" },
+];
+
+function updateLanguageLinks() {
+  const anchor = location.hash.slice(1);
+  const pageKind = document.body.dataset.pageKind;
+  const section = pageKind === "home"
+    ? homeSections.find((translations) => Object.values(translations).includes(anchor))
+    : undefined;
+
+  document.querySelectorAll(".language-option").forEach((link) => {
+    if (pageKind === "privacy") {
+      const language = { pt: "pt-BR", en: "en", es: "es" }[anchor] || "pt-BR";
+      const active = link.lang === language;
+      link.classList.toggle("is-active", active);
+      if (active) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    } else {
+      link.hash = section ? section[link.lang] : document.getElementById(anchor) ? anchor : "";
+    }
+  });
+}
+
+updateLanguageLinks();
+window.addEventListener("hashchange", updateLanguageLinks);
+
 const locale = root.lang.toLowerCase().startsWith("pt")
   ? "pt"
   : root.lang.toLowerCase().startsWith("es")
