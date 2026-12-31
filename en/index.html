@@ -29,29 +29,27 @@ footer_summary: "Native LaTeX editor for GNOME · Version 0.7.0"
 footer_top: "Back to the top ↑"
 ---
 <main>
-    <section class="hero" id="home">
+    <section class="hero home-hero" id="home">
       <div class="wrap hero-grid">
-        <div>
+        <div class="home-hero-copy">
           <p class="eyebrow">Scientific writing · GNOME · LaTeX</p>
           <h1>Write in LaTeX.<br>Stay in your flow.</h1>
-          <h2>A native editor for your documents and references.</h2>
+          <p class="hero-subtitle">A native editor for your documents and references.</p>
           <p class="lead">Ovenbird brings LaTeX document editing and a local bibliography into one app made for GNOME. Your files remain yours: simple, portable, and free from proprietary formats.</p>
-          <a class="button" href="#download">Download the app ↓</a>
-          <a class="plain" href="#features">Explore the features ↓</a>
-          <p class="status"><i></i>Version 0.7.0 available</p>
+          <div class="home-hero-actions">
+            <a class="button" href="#download">Download the app ↓</a>
+            <a class="plain" href="#features">Explore the features ↓</a>
+          </div>
+          <p class="status"><i aria-hidden="true"></i>Version 0.7.0 available</p>
         </div>
 
-        <figure class="preview" data-screenshot-rotator>
-          <div class="preview-stage">
-            <img class="preview-shot is-active" data-screenshot src="{{ '/manual/screenshots/code-editor.png' | relative_url }}" alt="Ovenbird LaTeX editor">
-            <img class="preview-shot" data-screenshot src="{{ '/manual/screenshots/reference-library.png' | relative_url }}" alt="Ovenbird references library" aria-hidden="true">
-          </div>
-          <figcaption class="preview-caption">Ovenbird LaTeX editor and references library</figcaption>
+        <figure class="home-hero-media">
+          <img src="{{ '/src/assets/images/ovenbird-illustration-hero.svg' | relative_url }}" alt="Conceptual illustration of the Ovenbird editor">
         </figure>
       </div>
     </section>
 
-    <section class="section" id="download">
+    <section class="section home-download" id="download">
       <div class="wrap">
         <div class="download-heading">
           <div>
@@ -63,46 +61,50 @@ footer_top: "Back to the top ↑"
       </div>
     </section>
 
-    <section class="section soft" id="features">
-      <div class="wrap split">
-        <div>
+    <section class="section soft home-features" id="features">
+      <div class="wrap">
+        <div class="home-section-heading">
           <p class="kicker">02 · Features</p>
           <h2>Everything you need to write, with your documents in place</h2>
         </div>
-        <div class="rows">
-          <article>
-            <b>01</b>
-            <div>
-              <h3>Two modes, one document</h3>
-              <p>Switch between Code and Visual while working on the same LaTeX content. Visual mode helps with common tasks while the original code stays accessible.</p>
-            </div>
+        <div class="home-feature-grid">
+          <article class="home-feature">
+            <span class="home-item-number" aria-hidden="true">01</span>
+            <h3>Two modes, one document</h3>
+            <p>Switch between Code and Visual while working on the same LaTeX content. Visual mode helps with common tasks while the original code stays accessible.</p>
           </article>
-          <article>
-            <b>02</b>
-            <div>
-              <h3>Local bibliography</h3>
-              <p>Create, search, and organize references in a library independent from your projects. Add citations to LaTeX documents.</p>
-            </div>
+          <article class="home-feature">
+            <span class="home-item-number" aria-hidden="true">02</span>
+            <h3>Local bibliography</h3>
+            <p>Create, search, and organize references in a library independent from your projects. Add citations to LaTeX documents.</p>
           </article>
-          <article>
-            <b>03</b>
-            <div>
-              <h3>Import and export BibTeX</h3>
-              <p>Import .bib files and export your library to share references across projects and tools.</p>
-            </div>
+          <article class="home-feature">
+            <span class="home-item-number" aria-hidden="true">03</span>
+            <h3>Import and export BibTeX</h3>
+            <p>Import .bib files and export your library to share references across projects and tools.</p>
           </article>
-          <article>
-            <b>04</b>
-            <div>
-              <h3>Native on GNOME</h3>
-              <p>Built with GTK 4 and Libadwaita, designed for Linux GNOME.</p>
-            </div>
+          <article class="home-feature">
+            <span class="home-item-number" aria-hidden="true">04</span>
+            <h3>Native on GNOME</h3>
+            <p>Built with GTK 4 and Libadwaita, designed for Linux GNOME.</p>
           </article>
+        </div>
+        <div class="home-feature-media">
+          <figure class="home-section-illustration home-library-illustration">
+            <img src="{{ '/src/assets/images/ovenbird-illustration-library.svg' | relative_url }}" alt="Illustration of the Ovenbird reference library">
+          </figure>
+          <figure class="preview home-app-preview" data-screenshot-rotator>
+            <div class="preview-stage">
+              <img class="preview-shot is-active" data-screenshot src="{{ '/manual/screenshots/code-editor.png' | relative_url }}" alt="Ovenbird LaTeX editor">
+              <img class="preview-shot" data-screenshot src="{{ '/manual/screenshots/reference-library.png' | relative_url }}" alt="Ovenbird references library" aria-hidden="true">
+            </div>
+            <figcaption class="preview-caption">Ovenbird LaTeX editor and references library</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section class="section" id="flow">
+    <section class="section home-workflow" id="flow">
       <div class="wrap">
         <div class="split intro">
           <div>
@@ -111,7 +113,10 @@ footer_top: "Back to the top ↑"
           </div>
           <p>Ovenbird works with familiar formats. Open a document or project folder and keep using your tools.</p>
         </div>
-        <div class="principles">
+        <figure class="home-section-illustration home-writing-illustration">
+          <img src="{{ '/src/assets/images/ovenbird-illustration-writing.svg' | relative_url }}" alt="Illustration of writing LaTeX documents">
+        </figure>
+        <div class="principles home-workflow-grid">
           <article>
             <b>01</b>
             <h3>LaTeX, without conversion</h3>
@@ -131,7 +136,7 @@ footer_top: "Back to the top ↑"
       </div>
     </section>
 
-    <section class="contact creator" id="creator">
+    <section class="contact creator home-creator" id="creator">
       <div class="wrap contact-row creator-row">
         <a class="creator-photo" href="https://diegopn.github.io/" aria-label="Visit Diego Pereira's website">
           <img src="{{ '/src/assets/images/diego-illustration.jpg' | relative_url }}" alt="Diego Pereira">

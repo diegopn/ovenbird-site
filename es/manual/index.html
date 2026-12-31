@@ -35,7 +35,7 @@ published_at: "2026-10-21"
     
     <section class="manual-hero" id="inicio">
       
-      <div class="wrap">
+      <div class="wrap manual-hero-inner">
         
         <p class="kicker">Manual de usuario · edición 1</p>
         
@@ -64,7 +64,7 @@ published_at: "2026-10-21"
 
     <div class="wrap manual-layout">
       
-      <aside class="manual-toc" aria-label="Contenido de este manual">
+      <nav class="manual-toc" aria-label="Contenido de este manual">
         
         <h2>En esta guía</h2>
         
@@ -89,17 +89,17 @@ published_at: "2026-10-21"
         
         </ol>
       
-      </aside>
+      </nav>
 
       
 
       <article class="manual-content">
         
         <section id="sobre">
-          
-          <p class="kicker">01 · Descripción general</p>
-          
-          <h2>Qué es Ovenbird</h2>
+          <header class="manual-section-heading">
+            <p class="kicker">01 · Descripción general</p>
+            <h2>Qué es Ovenbird</h2>
+          </header>
           
           <p>Ovenbird es una aplicación para Linux con escritorio GNOME que reúne un editor de documentos LaTeX y una biblioteca local de referencias BibTeX. Los archivos del proyecto se mantienen en formatos comunes, como .tex y .bib, y permanecen en la carpeta elegida por quien usa la aplicación.</p>
           
@@ -110,10 +110,10 @@ published_at: "2026-10-21"
         
 
         <section id="instalacao">
-          
-          <p class="kicker">02 · Instalación</p>
-          
-          <h2>Requisitos e instalación</h2>
+          <header class="manual-section-heading">
+            <p class="kicker">02 · Instalación</p>
+            <h2>Requisitos e instalación</h2>
+          </header>
           
           <ul>
             
@@ -151,7 +151,9 @@ published_at: "2026-10-21"
           
           <figure class="manual-shot">
             
-            <img class="manual-shot-image" src="../../manual/screenshots/about-v020.png" alt="Ventana Acerca de Ovenbird con la versión 0.2.0 y enlaces del proyecto." loading="lazy" decoding="async" width="1920" height="996">
+            <a class="manual-shot-link" href="{{ '/manual/screenshots/about-v020.png' | relative_url }}" aria-label="Abrir imagen en tamaño original: Ventana Acerca de Ovenbird con la versión 0.2.0 y enlaces del proyecto.">
+              <img class="manual-shot-image" src="{{ '/manual/screenshots/about-v020.png' | relative_url }}" alt="Ventana Acerca de Ovenbird con la versión 0.2.0 y enlaces del proyecto." loading="lazy" decoding="async" width="1920" height="996">
+            </a>
             
             <figcaption>Información de la aplicación después de instalarla.</figcaption>
           
@@ -162,10 +164,10 @@ published_at: "2026-10-21"
         
 
         <section id="projeto">
-          
-          <p class="kicker">03 · Proyectos</p>
-          
-          <h2>Primer inicio y proyectos</h2>
+          <header class="manual-section-heading">
+            <p class="kicker">03 · Proyectos</p>
+            <h2>Primer inicio y proyectos</h2>
+          </header>
           
           <p>La primera vez que se abre, Ovenbird muestra el editor sin ningún proyecto seleccionado. De forma predeterminada, en los siguientes inicios intenta volver a abrir el último proyecto utilizado. Puedes cambiar este comportamiento en las preferencias.</p>
           
@@ -195,7 +197,9 @@ published_at: "2026-10-21"
           
           <figure class="manual-shot">
             
-            <img class="manual-shot-image" src="../../manual/screenshots/new-project.webp" alt="Ventana Nuevo proyecto con una opción en blanco y plantillas ABNT, IEEE, ACM, Elsevier y Springer Nature." loading="lazy" decoding="async" width="1920" height="996">
+            <a class="manual-shot-link" href="{{ '/manual/screenshots/new-project.webp' | relative_url }}" aria-label="Abrir imagen en tamaño original: Ventana Nuevo proyecto con una opción en blanco y plantillas ABNT, IEEE, ACM, Elsevier y Springer Nature.">
+              <img class="manual-shot-image" src="{{ '/manual/screenshots/new-project.webp' | relative_url }}" alt="Ventana Nuevo proyecto con una opción en blanco y plantillas ABNT, IEEE, ACM, Elsevier y Springer Nature." loading="lazy" decoding="async" width="1920" height="996">
+            </a>
             
             <figcaption>Selección del punto de partida de un proyecto.</figcaption>
           
@@ -206,10 +210,10 @@ published_at: "2026-10-21"
         
 
         <section id="edicao">
-          
-          <p class="kicker">04 · Edición</p>
-          
-          <h2>Edita y compila tu documento</h2>
+          <header class="manual-section-heading">
+            <p class="kicker">04 · Edición</p>
+            <h2>Edita y compila tu documento</h2>
+          </header>
           
           <p>Abre un archivo <code>.tex</code> o <code>.bib</code> desde la lista de archivos del proyecto. Pulsa <strong>Ctrl+S</strong> para guardar y <strong>Ctrl+F</strong> para buscar texto en el archivo abierto.</p>
           
@@ -223,7 +227,9 @@ published_at: "2026-10-21"
           
           <figure class="manual-shot">
             
-            <img class="manual-shot-image" src="../../manual/screenshots/editor-options.webp" alt="Menú Más opciones del editor LaTeX desplegado, con acciones para insertar una imagen, una tabla, un comentario LaTeX, una nota al pie, una nota de revisión, una etiqueta y una referencia cruzada." loading="lazy" decoding="async" width="1920" height="996">
+            <a class="manual-shot-link" href="{{ '/manual/screenshots/editor-options.webp' | relative_url }}" aria-label="Abrir imagen en tamaño original: Menú Más opciones del editor LaTeX desplegado, con acciones para insertar una imagen, una tabla, un comentario LaTeX, una nota al pie, una nota de revisión, una etiqueta y una referencia cruzada.">
+              <img class="manual-shot-image" src="{{ '/manual/screenshots/editor-options.webp' | relative_url }}" alt="Menú Más opciones del editor LaTeX desplegado, con acciones para insertar una imagen, una tabla, un comentario LaTeX, una nota al pie, una nota de revisión, una etiqueta y una referencia cruzada." loading="lazy" decoding="async" width="1920" height="996">
+            </a>
             
             <figcaption>Herramientas disponibles en el menú Más opciones del editor.</figcaption>
           
@@ -231,7 +237,9 @@ published_at: "2026-10-21"
           
           <figure class="manual-shot">
             
-            <img class="manual-shot-image" src="../../manual/screenshots/code-editor.png" alt="Editor de Ovenbird en modo Código, con los archivos del proyecto a la izquierda y un documento LaTeX abierto." loading="lazy" decoding="async" width="1920" height="996">
+            <a class="manual-shot-link" href="{{ '/manual/screenshots/code-editor.png' | relative_url }}" aria-label="Abrir imagen en tamaño original: Editor de Ovenbird en modo Código, con los archivos del proyecto a la izquierda y un documento LaTeX abierto.">
+              <img class="manual-shot-image" src="{{ '/manual/screenshots/code-editor.png' | relative_url }}" alt="Editor de Ovenbird en modo Código, con los archivos del proyecto a la izquierda y un documento LaTeX abierto." loading="lazy" decoding="async" width="1920" height="996">
+            </a>
             
             <figcaption>Edición del código fuente LaTeX en el modo Código (Code).</figcaption>
           
@@ -239,7 +247,9 @@ published_at: "2026-10-21"
           
           <figure class="manual-shot">
             
-            <img class="manual-shot-image" src="../../manual/screenshots/visual-editor.png" alt="Editor de Ovenbird en modo Visual, que muestra el contenido con formato del documento LaTeX." loading="lazy" decoding="async" width="1920" height="996">
+            <a class="manual-shot-link" href="{{ '/manual/screenshots/visual-editor.png' | relative_url }}" aria-label="Abrir imagen en tamaño original: Editor de Ovenbird en modo Visual, que muestra el contenido con formato del documento LaTeX.">
+              <img class="manual-shot-image" src="{{ '/manual/screenshots/visual-editor.png' | relative_url }}" alt="Editor de Ovenbird en modo Visual, que muestra el contenido con formato del documento LaTeX." loading="lazy" decoding="async" width="1920" height="996">
+            </a>
             
             <figcaption>Edición visual del mismo documento LaTeX.</figcaption>
           
@@ -251,7 +261,9 @@ published_at: "2026-10-21"
           
           <figure class="manual-shot">
             
-            <img class="manual-shot-image" src="../../manual/screenshots/bib-entry-picker.webp" alt="Editor con un archivo BibTeX abierto y la ventana Añadir referencia bibliográfica, con búsqueda y entradas de la biblioteca local." loading="lazy" decoding="async" width="1920" height="996">
+            <a class="manual-shot-link" href="{{ '/manual/screenshots/bib-entry-picker.webp' | relative_url }}" aria-label="Abrir imagen en tamaño original: Editor con un archivo BibTeX abierto y la ventana Añadir referencia bibliográfica, con búsqueda y entradas de la biblioteca local.">
+              <img class="manual-shot-image" src="{{ '/manual/screenshots/bib-entry-picker.webp' | relative_url }}" alt="Editor con un archivo BibTeX abierto y la ventana Añadir referencia bibliográfica, con búsqueda y entradas de la biblioteca local." loading="lazy" decoding="async" width="1920" height="996">
+            </a>
             
             <figcaption>Elige una entrada de la biblioteca local para insertarla en el archivo .bib abierto.</figcaption>
           
@@ -263,7 +275,9 @@ published_at: "2026-10-21"
           
           <figure class="manual-shot">
             
-            <img class="manual-shot-image" src="../../manual/screenshots/compiled-pdf.webp" alt="Editor de Ovenbird con un archivo BibTeX del proyecto abierto a la izquierda y la vista previa del PDF compilado a la derecha." loading="lazy" decoding="async" width="1920" height="996">
+            <a class="manual-shot-link" href="{{ '/manual/screenshots/compiled-pdf.webp' | relative_url }}" aria-label="Abrir imagen en tamaño original: Editor de Ovenbird con un archivo BibTeX del proyecto abierto a la izquierda y la vista previa del PDF compilado a la derecha.">
+              <img class="manual-shot-image" src="{{ '/manual/screenshots/compiled-pdf.webp' | relative_url }}" alt="Editor de Ovenbird con un archivo BibTeX del proyecto abierto a la izquierda y la vista previa del PDF compilado a la derecha." loading="lazy" decoding="async" width="1920" height="996">
+            </a>
             
             <figcaption>Archivo BibTeX del proyecto y PDF compilado en el área de vista previa.</figcaption>
           
@@ -274,16 +288,18 @@ published_at: "2026-10-21"
         
 
         <section id="biblioteca">
-          
-          <p class="kicker">05 · Referencias</p>
-          
-          <h2>Organiza la biblioteca BibTeX</h2>
+          <header class="manual-section-heading">
+            <p class="kicker">05 · Referencias</p>
+            <h2>Organiza la biblioteca BibTeX</h2>
+          </header>
           
           <p>Abre <strong>Referencias (References)</strong> en la barra lateral para acceder a la biblioteca local. Busca los registros y filtra por autor, año, etiqueta o tipo. También puedes ordenarlos por título, autor, año o etiqueta, en orden ascendente o descendente.</p>
           
           <figure class="manual-shot">
             
-            <img class="manual-shot-image" src="../../manual/screenshots/reference-library.png" alt="Biblioteca local de Ovenbird con una lista de referencias, búsqueda, filtros y botón para añadir referencias." loading="lazy" decoding="async" width="1920" height="996">
+            <a class="manual-shot-link" href="{{ '/manual/screenshots/reference-library.png' | relative_url }}" aria-label="Abrir imagen en tamaño original: Biblioteca local de Ovenbird con una lista de referencias, búsqueda, filtros y botón para añadir referencias.">
+              <img class="manual-shot-image" src="{{ '/manual/screenshots/reference-library.png' | relative_url }}" alt="Biblioteca local de Ovenbird con una lista de referencias, búsqueda, filtros y botón para añadir referencias." loading="lazy" decoding="async" width="1920" height="996">
+            </a>
             
             <figcaption>Búsqueda, filtros y lista de la biblioteca local.</figcaption>
           
@@ -297,7 +313,9 @@ published_at: "2026-10-21"
           
           <figure class="manual-shot">
             
-            <img class="manual-shot-image" src="../../manual/screenshots/add-reference.webp" alt="Formulario Nueva referencia con el tipo, la clave de cita, el título, los autores y los campos bibliográficos de un artículo." loading="lazy" decoding="async" width="1920" height="996">
+            <a class="manual-shot-link" href="{{ '/manual/screenshots/add-reference.webp' | relative_url }}" aria-label="Abrir imagen en tamaño original: Formulario Nueva referencia con el tipo, la clave de cita, el título, los autores y los campos bibliográficos de un artículo.">
+              <img class="manual-shot-image" src="{{ '/manual/screenshots/add-reference.webp' | relative_url }}" alt="Formulario Nueva referencia con el tipo, la clave de cita, el título, los autores y los campos bibliográficos de un artículo." loading="lazy" decoding="async" width="1920" height="996">
+            </a>
             
             <figcaption>Formulario de referencia; los campos disponibles dependen del tipo elegido.</figcaption>
           
@@ -315,7 +333,9 @@ published_at: "2026-10-21"
           
           <figure class="manual-shot">
             
-            <img class="manual-shot-image" src="../../manual/screenshots/reference-tags.webp" alt="Pantalla Gestionar etiquetas con búsqueda, ordenación por nombre y controles para añadir, editar y eliminar etiquetas." loading="lazy" decoding="async" width="1920" height="996">
+            <a class="manual-shot-link" href="{{ '/manual/screenshots/reference-tags.webp' | relative_url }}" aria-label="Abrir imagen en tamaño original: Pantalla Gestionar etiquetas con búsqueda, ordenación por nombre y controles para añadir, editar y eliminar etiquetas.">
+              <img class="manual-shot-image" src="{{ '/manual/screenshots/reference-tags.webp' | relative_url }}" alt="Pantalla Gestionar etiquetas con búsqueda, ordenación por nombre y controles para añadir, editar y eliminar etiquetas." loading="lazy" decoding="async" width="1920" height="996">
+            </a>
             
             <figcaption>Gestión de etiquetas para organizar referencias.</figcaption>
           
@@ -325,7 +345,9 @@ published_at: "2026-10-21"
           
           <figure class="manual-shot">
             
-            <img class="manual-shot-image" src="../../manual/screenshots/reference-authors.webp" alt="Pantalla Gestionar autores con búsqueda, ordenación, recuento de referencias y controles para añadir, editar y eliminar autores." loading="lazy" decoding="async" width="1920" height="996">
+            <a class="manual-shot-link" href="{{ '/manual/screenshots/reference-authors.webp' | relative_url }}" aria-label="Abrir imagen en tamaño original: Pantalla Gestionar autores con búsqueda, ordenación, recuento de referencias y controles para añadir, editar y eliminar autores.">
+              <img class="manual-shot-image" src="{{ '/manual/screenshots/reference-authors.webp' | relative_url }}" alt="Pantalla Gestionar autores con búsqueda, ordenación, recuento de referencias y controles para añadir, editar y eliminar autores." loading="lazy" decoding="async" width="1920" height="996">
+            </a>
             
             <figcaption>Lista de autores y cantidad de referencias asociadas a cada registro.</figcaption>
           
@@ -333,7 +355,9 @@ published_at: "2026-10-21"
           
           <figure class="manual-shot">
             
-            <img class="manual-shot-image" src="../../manual/screenshots/author-details.webp" alt="Ventana Detalles del autor con el nombre completo, el nombre usado en las referencias, ORCID, correo electrónico, institución y número de referencias." loading="lazy" decoding="async" width="1920" height="996">
+            <a class="manual-shot-link" href="{{ '/manual/screenshots/author-details.webp' | relative_url }}" aria-label="Abrir imagen en tamaño original: Ventana Detalles del autor con el nombre completo, el nombre usado en las referencias, ORCID, correo electrónico, institución y número de referencias.">
+              <img class="manual-shot-image" src="{{ '/manual/screenshots/author-details.webp' | relative_url }}" alt="Ventana Detalles del autor con el nombre completo, el nombre usado en las referencias, ORCID, correo electrónico, institución y número de referencias." loading="lazy" decoding="async" width="1920" height="996">
+            </a>
             
             <figcaption>Datos almacenados en el perfil local de cada autor.</figcaption>
           
@@ -344,13 +368,17 @@ published_at: "2026-10-21"
         
 
         <section id="importar-exportar">
-          <p class="kicker">06 · Intercambio</p>
-          <h2>Importar y exportar referencias</h2>
+          <header class="manual-section-heading">
+            <p class="kicker">06 · Intercambio</p>
+            <h2>Importar y exportar referencias</h2>
+          </header>
           <p>El intercambio es manual y se realiza mediante un archivo. En este flujo, Ovenbird solo admite BibTeX (.bib); no hay conexión de cuentas ni sincronización automática. El formato transfiere datos bibliográficos y algunos campos pueden mapearse de forma diferente. No se garantiza la transferencia de PDF u otros adjuntos, notas ni colecciones. Al importar, Ovenbird omite las referencias cuyas claves de cita ya existen y no actualiza esos registros.</p>
           <h3>Importar a Ovenbird</h3>
           <p>Exporta la biblioteca, una colección o las referencias seleccionadas en la plataforma de origen como un archivo <strong>BibTeX (.bib)</strong>. Después, en Ovenbird, abre <strong>Referencias → Importar referencias → BibTeX (.bib)</strong> y selecciona el archivo.</p>
           <figure class="manual-shot">
-            <img class="manual-shot-image" src="../../manual/screenshots/bibtex-import-export.webp" alt="Captura de una versión anterior de la biblioteca local, con el menú de importación y exportación BibTeX abierto." loading="lazy" decoding="async" width="1920" height="996">
+            <a class="manual-shot-link" href="{{ '/manual/screenshots/bibtex-import-export.webp' | relative_url }}" aria-label="Abrir imagen en tamaño original: Captura de una versión anterior de la biblioteca local, con el menú de importación y exportación BibTeX abierto.">
+              <img class="manual-shot-image" src="{{ '/manual/screenshots/bibtex-import-export.webp' | relative_url }}" alt="Captura de una versión anterior de la biblioteca local, con el menú de importación y exportación BibTeX abierto." loading="lazy" decoding="async" width="1920" height="996">
+            </a>
             <figcaption>Captura anterior: ahora las acciones se llaman Importar referencias y Exportar referencias; BibTeX (.bib) se elige en el diálogo.</figcaption>
           </figure>
           <h4 id="intercambio-zotero">Zotero</h4>
@@ -373,10 +401,10 @@ published_at: "2026-10-21"
         </section>
 
         <section id="dados">
-          
-          <p class="kicker">07 · Datos</p>
-          
-          <h2>Dónde se guardan los archivos y cómo hacer copias</h2>
+          <header class="manual-section-heading">
+            <p class="kicker">07 · Datos</p>
+            <h2>Dónde se guardan los archivos y cómo hacer copias</h2>
+          </header>
           
           <p>Los documentos y archivos de cada proyecto se guardan en la carpeta elegida al crear o abrir el proyecto. La biblioteca y la configuración de la aplicación se guardan por separado de los archivos del proyecto.</p>
           
@@ -391,10 +419,10 @@ published_at: "2026-10-21"
         
 
         <section id="solucao">
-          
-          <p class="kicker">08 · Solución de problemas</p>
-          
-          <h2>Problemas habituales</h2>
+          <header class="manual-section-heading">
+            <p class="kicker">08 · Solución de problemas</p>
+            <h2>Problemas habituales</h2>
+          </header>
           
           <h3>No se puede volver a abrir el último proyecto</h3>
           
@@ -423,10 +451,10 @@ published_at: "2026-10-21"
         
 
         <section id="software-info">
-          
-          <p class="kicker">09 · Información</p>
-          
-          <h2>Ficha del software y del manual</h2>
+          <header class="manual-section-heading">
+            <p class="kicker">09 · Información</p>
+            <h2>Ficha del software y del manual</h2>
+          </header>
           
           <h3>Software documentado en este manual</h3>
           
