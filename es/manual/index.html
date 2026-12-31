@@ -114,7 +114,7 @@ published_at: "2026-10-21"
             <p class="kicker">02 · Instalación</p>
             <h2>Requisitos e instalación</h2>
           </header>
-          <p>En la <a href="{{ '/' | relative_url }}es/#download">página de descargas</a>, elige el paquete para tu sistema. En Linux, comprueba si el equipo usa x86_64 o ARM64 antes de descargarlo.</p>
+          <p>En la <a href="{{ page.home_path | relative_url }}#download">página de descargas</a>, elige el paquete para tu sistema. En Linux, comprueba si el equipo usa x86_64 o ARM64 antes de descargarlo.</p>
           <ul>
             <li><strong>Ubuntu y Debian:</strong> descarga el archivo .deb y ábrelo en el gestor de paquetes del sistema. Desde la carpeta del archivo, puedes ejecutar <code>sudo apt install ./archivo.deb</code>, sustituyendo el nombre por el del paquete descargado.</li>
             <li><strong>Fedora y derivados:</strong> descarga el archivo .rpm y ábrelo en el gestor de software. Desde la carpeta del archivo, usa <code>sudo dnf install ./archivo.rpm</code> con el nombre correcto.</li>
@@ -464,11 +464,11 @@ published_at: "2026-10-21"
             
             <li><a href="https://github.com/diegopn/ovenbird" target="_blank" rel="noopener noreferrer">Repositorio de Ovenbird</a></li>
             
-            <li><a href="https://diegopn.github.io/ovenbird-site/" target="_blank" rel="noopener noreferrer">Sitio del proyecto</a></li>
+            <li><a href="{{ page.home_path | relative_url }}">Sitio del proyecto</a></li>
             
             <li><a href="https://github.com/diegopn/ovenbird/issues/new" target="_blank" rel="noopener noreferrer">Informar de un problema</a></li>
             
-            <li><a href="{{ '/es/' | relative_url }}#download">Ver opciones de descarga</a></li>
+            <li><a href="{{ page.home_path | relative_url }}#download">Ver opciones de descarga</a></li>
           
           </ul>
           

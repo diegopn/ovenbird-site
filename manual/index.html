@@ -76,7 +76,7 @@ modified_at: "2026-12-30"
             <p class="kicker">02 · Instalação</p>
             <h2>Requisitos e instalação</h2>
           </header>
-          <p>Na <a href="{{ '/' | relative_url }}#download">página de downloads</a>, escolha o pacote para seu sistema. No Linux, confira se o computador usa x86_64 ou ARM64 antes de baixar.</p>
+          <p>Na <a href="{{ page.home_path | relative_url }}#download">página de downloads</a>, escolha o pacote para seu sistema. No Linux, confira se o computador usa x86_64 ou ARM64 antes de baixar.</p>
           <ul>
             <li><strong>Ubuntu e Debian:</strong> baixe o arquivo .deb e abra-o no gerenciador de pacotes do sistema. Pelo terminal, entre na pasta do arquivo e execute <code>sudo apt install ./arquivo.deb</code>, substituindo o nome pelo do pacote baixado.</li>
             <li><strong>Fedora e derivados:</strong> baixe o arquivo .rpm e abra-o no gerenciador de software. Pelo terminal, use <code>sudo dnf install ./arquivo.rpm</code> na pasta do arquivo, com o nome correto.</li>
@@ -301,9 +301,9 @@ modified_at: "2026-12-30"
           <h3>Links do projeto</h3>
           <ul>
             <li><a href="https://github.com/diegopn/ovenbird" target="_blank" rel="noopener noreferrer">Repositório do Ovenbird</a></li>
-            <li><a href="https://diegopn.github.io/ovenbird-site/" target="_blank" rel="noopener noreferrer">Site do projeto</a></li>
+            <li><a href="{{ page.home_path | relative_url }}">Site do projeto</a></li>
             <li><a href="https://github.com/diegopn/ovenbird/issues/new" target="_blank" rel="noopener noreferrer">Relatar um problema</a></li>
-            <li><a href="{{ '/' | relative_url }}#download">Ver opções de download</a></li>
+            <li><a href="{{ page.home_path | relative_url }}#download">Ver opções de download</a></li>
           </ul>
           <p class="manual-print-note">Para salvar este manual em PDF, use a opção de impressão do navegador e escolha “Salvar como PDF”.</p>
         </section>
