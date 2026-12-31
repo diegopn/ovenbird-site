@@ -40,4 +40,4 @@ Para visualizar localmente, instale o Jekyll e execute jekyll serve. A configura
 
 O seletor de idioma navega entre páginas equivalentes. A preferência de tema claro/escuro é salva no navegador.
 
-Os ícones de Debian, Fedora e Snapcraft usam os vetores do [Simple Icons](https://simpleicons.org/). As marcas pertencem aos respectivos titulares.
+Os ícones de Linux, Debian, Fedora e Snapcraft usam os vetores do [Simple Icons](https://simpleicons.org/). As marcas pertencem aos respectivos titulares.
