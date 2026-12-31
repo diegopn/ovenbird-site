@@ -19,10 +19,12 @@
               <article class="package-card">
                 <div class="package-card-heading">
                   <span class="package-symbol">{% if package.format == 'EXE' %}{% include package-icon.html icon=package.format %}{% else %}{% include brand-icon.html icon=package.format %}{% endif %}</span>
-                  <h4>{{ ui.titles[package.format] }}</h4>
+                  <div class="package-card-copy">
+                    <h4>{{ ui.titles[package.format] }}</h4>
+                    <p class="package-description">{{ site.data.package_descriptions[package.format][language] | escape | newline_to_br }}</p>
+                  </div>
                   {% unless package.format == 'Snap' %}<span class="package-format">{{ package.format }}</span>{% endunless %}
                 </div>
-                <p class="package-description">{{ site.data.package_descriptions[package.format][language] | escape | newline_to_br }}</p>
                 <div class="package-links{% if package.format == 'Snap' %} package-links--store{% endif %}">
                   {% if package.format == 'Snap' %}
                     <a class="package-link" href="https://snapcraft.io/ovenbird">{{ ui.store }}</a>
