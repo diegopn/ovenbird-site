@@ -37,7 +37,7 @@ function setTheme(theme, save = true) {
   themeToggle.setAttribute("aria-pressed", String(dark));
   themeToggle.setAttribute("aria-label", dark ? labels.light : labels.dark);
   themeToggle.title = dark ? labels.light : labels.dark;
-  themeColor.content = dark ? "#101416" : "#ffffff";
+  themeColor.content = dark ? "#171e1a" : "#fafbf8";
 
   if (save) {
     try {

@@ -14,10 +14,10 @@
   </a>
 
   <nav class="main-nav" id="main-nav" aria-label="{% if page.lang == 'en' %}Main navigation{% elsif page.lang == 'es' %}Navegación principal{% else %}Navegação principal{% endif %}">
-    <a href="{{ page.home_path | relative_url }}#download">{{ page.navigation.download | escape }}</a>
-    <a href="{{ page.home_path | relative_url }}#{{ page.features_anchor }}">{{ page.navigation.features | escape }}</a>
-    <a href="{{ page.home_path | relative_url }}#{{ page.workflow_anchor }}">{{ page.navigation.how | escape }}</a>
-    <a href="{{ page.manual_path | relative_url }}"{% if page.page_kind == "manual" %} aria-current="page"{% endif %}>{{ page.navigation.manual | escape }}</a>
+    <a class="nav-link" href="{{ page.home_path | relative_url }}#download">{{ page.navigation.download | escape }}</a>
+    <a class="nav-link" href="{{ page.home_path | relative_url }}#{{ page.features_anchor }}">{{ page.navigation.features | escape }}</a>
+    <a class="nav-link" href="{{ page.home_path | relative_url }}#{{ page.workflow_anchor }}">{{ page.navigation.how | escape }}</a>
+    <a class="nav-link" href="{{ page.manual_path | relative_url }}"{% if page.page_kind == "manual" %} aria-current="page"{% endif %}>{{ page.navigation.manual | escape }}</a>
   </nav>
 
   <div class="header-actions">
@@ -26,9 +26,9 @@
     </a>
 
     <div class="language-switcher" role="group" aria-label="{{ page.navigation.language | escape }}">
-      <a class="language-option{% if page.lang == 'pt-BR' %} is-active{% endif %}" href="{{ page.translations.pt | relative_url }}" lang="pt-BR"{% if page.lang == "pt-BR" %} aria-current="page"{% endif %}>PT</a>
-      <a class="language-option{% if page.lang == 'en' %} is-active{% endif %}" href="{{ page.translations.en | relative_url }}" lang="en"{% if page.lang == "en" %} aria-current="page"{% endif %}>EN</a>
-      <a class="language-option{% if page.lang == 'es' %} is-active{% endif %}" href="{{ page.translations.es | relative_url }}" lang="es"{% if page.lang == "es" %} aria-current="page"{% endif %}>ES</a>
+      <a class="language-option{% if page.lang == 'pt-BR' %} is-active{% endif %}" href="{{ page.translations.pt | relative_url }}" lang="pt-BR" hreflang="pt-BR" aria-label="PT · Português" {% if page.lang == "pt-BR" %}aria-current="page"{% endif %}>PT</a>
+      <a class="language-option{% if page.lang == 'en' %} is-active{% endif %}" href="{{ page.translations.en | relative_url }}" lang="en" hreflang="en" aria-label="EN · English" {% if page.lang == "en" %}aria-current="page"{% endif %}>EN</a>
+      <a class="language-option{% if page.lang == 'es' %} is-active{% endif %}" href="{{ page.translations.es | relative_url }}" lang="es" hreflang="es" aria-label="ES · Español" {% if page.lang == "es" %}aria-current="page"{% endif %}>ES</a>
     </div>
 
     <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="{{ page.navigation.theme | escape }}" title="{{ page.navigation.theme | escape }}">
@@ -37,7 +37,7 @@
     </button>
 
     <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="main-nav">
-      <span></span><span></span><span></span>
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
       <span class="sr-only">{{ page.navigation.menu | escape }}</span>
     </button>
   </div>
