@@ -1,10 +1,6 @@
 pt:
   microsoft_store: "Acessar Microsoft Store"
-  facts:
-    formats: "Formatos"
-    platforms: "Plataformas"
-    license: "Licença"
-    technologies: "Tecnologias"
+  visit_store: "Acessar loja"
   intro: "Escolha seu pacote para Linux ou Windows."
   download: "Baixar"
   store: "Acessar Snap Store"
@@ -14,14 +10,10 @@ pt:
     DEB: "Ubuntu e Debian"
     RPM: "Fedora e derivados"
     Snap: "Snap"
-    EXE: "Instalador Windows (alfa)"
+    EXE: "Instalador Windows"
 en:
   microsoft_store: "Visit Microsoft Store"
-  facts:
-    formats: "Formats"
-    platforms: "Platforms"
-    license: "License"
-    technologies: "Technologies"
+  visit_store: "Visit store"
   intro: "Choose a package for Linux or Windows."
   download: "Download"
   store: "Visit Snap Store"
@@ -31,14 +23,10 @@ en:
     DEB: "Ubuntu and Debian"
     RPM: "Fedora and derivatives"
     Snap: "Snap"
-    EXE: "Windows installer (alpha)"
+    EXE: "Windows installer"
 es:
   microsoft_store: "Visitar Microsoft Store"
-  facts:
-    formats: "Formatos"
-    platforms: "Plataformas"
-    license: "Licencia"
-    technologies: "Tecnologías"
+  visit_store: "Visitar tienda"
   intro: "Elige un paquete para Linux o Windows."
   download: "Descargar"
   store: "Visitar Snap Store"
@@ -48,4 +36,4 @@ es:
     DEB: "Ubuntu y Debian"
     RPM: "Fedora y derivados"
     Snap: "Snap"
-    EXE: "Instalador de Windows (alfa)"
+    EXE: "Instalador de Windows"

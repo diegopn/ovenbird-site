@@ -1,27 +1,27 @@
 DEB:
-  pt: Ubuntu, Debian e derivados
-  en: Ubuntu, Debian and derivatives
-  es: Ubuntu, Debian y derivados
+  pt: Distribuições DEB
+  en: DEB distributions
+  es: Distribuciones DEB
 RPM:
-  pt: Fedora e distribuições compatíveis
-  en: Fedora and compatible distributions
-  es: Fedora y distribuciones compatibles
+  pt: Distribuições RPM
+  en: RPM distributions
+  es: Distribuciones RPM
 AppImage:
   pt: Executável portátil para Linux
   en: Portable Linux executable
   es: Ejecutable portátil para Linux
 Snap:
-  pt: Disponível para x64 (Intel/AMD) e ARM64 (aarch64), com atualizações automáticas pela Snap Store.
-  en: Available for x64 (Intel/AMD) and ARM64 (aarch64), with automatic updates through the Snap Store.
-  es: Disponible para x64 (Intel/AMD) y ARM64 (aarch64), con actualizaciones automáticas desde Snap Store.
+  pt: x86_64 · ARM64
+  en: x86_64 · ARM64
+  es: x86_64 · ARM64
 Flatpak:
   pt: Pacote para desktops com Flatpak
   en: Package for desktops with Flatpak
   es: Paquete para escritorios con Flatpak
 EXE:
-  pt: Versão alfa em desenvolvimento. Pode apresentar falhas.
-  en: Alpha version in development. May contain bugs.
-  es: Versión alfa en desarrollo. Puede presentar fallos.
+  pt: Versão alfa
+  en: Alpha version
+  es: Versión alfa
 DMG:
   pt: Imagem de disco para Apple Silicon
   en: Disk image for Apple Silicon
