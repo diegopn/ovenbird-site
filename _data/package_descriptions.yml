@@ -14,10 +14,6 @@ Snap:
   pt: Instalação e atualizações pela Snap Store.
   en: Install and update via the Snap Store.
   es: Instalación y actualizaciones desde Snap Store.
-Flatpak:
-  pt: Pacote para desktops com Flatpak
-  en: Package for desktops with Flatpak
-  es: Paquete para escritorios con Flatpak
 EXE:
   pt: Versão alfa em desenvolvimento. Pode apresentar falhas.
   en: Alpha version in development. May contain bugs.
