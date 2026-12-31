@@ -19,33 +19,30 @@
               <article class="package-card">
                 <div class="package-card-heading">
                   <span class="package-symbol">{% if package.format == 'EXE' %}{% include package-icon.html icon=package.format %}{% else %}{% include brand-icon.html icon=package.format %}{% endif %}</span>
-                  <h4>{{ ui.titles[package.format] }}</h4>
-                  <p class="package-description">{{ site.data.package_descriptions[package.format][language] | escape | newline_to_br }}</p>
-                  {% unless package.format == 'Snap' %}<span class="package-format">{{ package.format }}</span>{% endunless %}
+                  <div>
+                    <h4>{{ ui.titles[package.format] }}</h4>
+                    <p class="package-description">{{ site.data.package_descriptions[package.format][language] | escape }}</p>
+                  </div>
                 </div>
-                <div class="package-links{% if package.format == 'Snap' %} package-links--store{% endif %}">
+                <div class="package-actions">
                   {% if package.format == 'Snap' %}
-                    <a class="package-link" href="https://snapcraft.io/ovenbird">{{ ui.store }}</a>
+                    <a class="package-link package-link--primary" href="https://snapcraft.io/ovenbird">{{ ui.store }} <span aria-hidden="true">↗</span></a>
                   {% else %}
-                    {% for file in package.files %}
-                      <a class="package-link" href="{{ release_url }}{{ file[1] | escape }}" aria-label="{{ ui.download }} {{ package.format }} · {{ file[0] }}">
-                        <span class="package-link-copy">
-                          {% if file[0] == 'x86_64' %}
-                            <strong>x86_64</strong><small>{{ ui.intel }}</small>
-                          {% else %}
-                            <strong>ARM64</strong><small>ARM · aarch64</small>
-                          {% endif %}
-                        </span>
-                      </a>
-                    {% endfor %}
-                    {% if system == 'Windows' %}
-                      <button class="package-link" type="button" disabled><span class="package-link-copy"><strong>ARM64</strong><small>{{ ui.soon }}</small></span></button>
+                    <div class="package-links">
+                      {% for file in package.files %}
+                        <a class="package-link{% if forloop.first %} package-link--primary{% endif %}" href="{{ release_url }}{{ file[1] | escape }}" aria-label="{{ ui.download }} {{ package.format }} · {{ file[0] }}" title="{% if file[0] == 'x86_64' %}{{ ui.intel }}{% else %}ARM · aarch64{% endif %}">
+                          <span aria-hidden="true">↓</span> {% if file[0] == 'x86_64' %}x86_64{% else %}ARM64{% endif %}
+                        </a>
+                      {% endfor %}
+                      {% if system == 'Windows' %}
+                        <span class="package-unavailable">ARM64 · {{ ui.soon }}</span>
+                      {% endif %}
+                    </div>
+                    {% if package.format == 'EXE' %}
+                      <a class="package-store-link" href="https://apps.microsoft.com/detail/9N4DR8S8J2X8">{{ ui.microsoft_store }} <span aria-hidden="true">↗</span></a>
                     {% endif %}
                   {% endif %}
                 </div>
-                {% if package.format == 'EXE' %}
-                  <a class="package-store-link" href="https://apps.microsoft.com/detail/9N4DR8S8J2X8">{{ ui.microsoft_store }} <span aria-hidden="true">↗</span></a>
-                {% endif %}
               </article>
             {% endif %}
           {% endfor %}
