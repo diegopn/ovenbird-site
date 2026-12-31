@@ -19,13 +19,11 @@
               <article class="package-card">
                 <div class="package-card-heading">
                   <span class="package-symbol">{% if package.format == 'EXE' %}{% include package-icon.html icon=package.format %}{% else %}{% include brand-icon.html icon=package.format %}{% endif %}</span>
-                  <div class="package-copy">
-                    <h4>{{ ui.titles[package.format] }}</h4>
-                    <p>{{ site.data.package_descriptions[package.format][language] }}</p>
-                  </div>
+                  <h4>{{ ui.titles[package.format] }}</h4>
                   {% unless package.format == 'Snap' %}<span class="package-format">{{ package.format }}</span>{% endunless %}
                 </div>
-                <div class="package-links{% if package.format == 'Snap' %} package-links--store{% elsif system == 'Windows' %} package-links--windows{% endif %}">
+                <p class="package-description">{{ site.data.package_descriptions[package.format][language] | escape | newline_to_br }}</p>
+                <div class="package-links{% if package.format == 'Snap' %} package-links--store{% endif %}">
                   {% if package.format == 'Snap' %}
                     <a class="package-link" href="https://snapcraft.io/ovenbird">{{ ui.store }}</a>
                   {% else %}
@@ -44,12 +42,10 @@
                       <button class="package-link" type="button" disabled><span class="package-link-copy"><strong>ARM64</strong><small>{{ ui.soon }}</small></span></button>
                     {% endif %}
                   {% endif %}
-                  {% if package.format == 'EXE' %}
-                    <a class="package-link" href="https://apps.microsoft.com/detail/9N4DR8S8J2X8" aria-label="{{ ui.microsoft_store }}">
-                      <span class="package-link-copy"><strong>Microsoft Store</strong><small>{{ ui.visit_store }}</small></span>
-                    </a>
-                  {% endif %}
                 </div>
+                {% if package.format == 'EXE' %}
+                  <a class="package-store-link" href="https://apps.microsoft.com/detail/9N4DR8S8J2X8">{{ ui.microsoft_store }} <span aria-hidden="true">↗</span></a>
+                {% endif %}
               </article>
             {% endif %}
           {% endfor %}
@@ -57,4 +53,10 @@
       </section>
     {% endfor %}
   </div>
+  <dl class="download-facts">
+    <div><dt>{{ ui.facts.formats }}</dt><dd>DEB · RPM · Snap · EXE</dd></div>
+    <div><dt>{{ ui.facts.platforms }}</dt><dd>Linux · Windows</dd></div>
+    <div><dt>{{ ui.facts.license }}</dt><dd>GPL-3.0-or-later</dd></div>
+    <div><dt>{{ ui.facts.technologies }}</dt><dd>GTK 4 · Libadwaita · Rust</dd></div>
+  </dl>
 </div>
